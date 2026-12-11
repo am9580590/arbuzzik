@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>ArBuZzIk — Каталог продукції</title>
+  <script src="https://telegram.org"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: #f5f5f7; color: #111; padding-bottom: 40px; }
+    header { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid #e5e7eb; padding: 12px 16px; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 8px; }
+    .title { font-size: 18px; font-weight: 800; letter-spacing: -0.3px; }
+    .subtitle { font-size: 11px; color: #666; }
+    .top-actions { display: flex; gap: 6px; align-items: center; }
+    .contact-btn { background: #f0f1f5; color: #111; border: none; padding: 7px 11px; border-radius: 20px; font-size: 12px; font-weight: 600; white-space: nowrap; cursor: pointer; }
+    .list-btn { background: #2563eb; color: #fff; border: none; padding: 7px 13px; border-radius: 20px; font-size: 12px; font-weight: 600; white-space: nowrap; cursor: pointer; }
+    .search { width: 100%; background: #f0f1f5; border: none; padding: 10px 14px; border-radius: 12px; font-size: 14px; outline: none; margin-bottom: 10px; }
+    
+    /* Глобальные разделы */
+    .sections { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; }
+    .sections::-webkit-scrollbar { display: none; }
+    .sec-btn { background: #f0f1f5; color: #333; border: none; padding: 7px 13px; border-radius: 12px; font-size: 13px; font-weight: 700; white-space: nowrap; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: all 0.15s; }
+    .sec-btn.active { background: #111; color: #fff; }
+    .sec-arrow { font-size: 10px; opacity: 0.8; }
+
+    /* Раскрывающиеся подкатегории */
+    .subcats { display: none; gap: 6px; overflow-x: auto; padding-top: 8px; margin-top: 8px; border-top: 1px dashed #e5e7eb; }
+    .subcats.open { display: flex; }
+    .subcats::-webkit-scrollbar { display: none; }
+    .sub-btn { background: #eef2ff; color: #1e40af; border: 1px solid #dbeafe; padding: 5px 11px; border-radius: 9px; font-size: 12px; font-weight: 600; white-space: nowrap; cursor: pointer; }
+    .sub-btn.active { background: #2563eb; color: #fff; border-color: #2563eb; }
+
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; padding: 14px; max-width: 960px; margin: 0 auto; }
+    @media (min-width: 700px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+    .card { background: #fff; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+    .img-box { position: relative; width: 100%; padding-top: 100%; background: #e5e7eb; cursor: pointer; }
+    .img-box img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+    .badge { position: absolute; bottom: 8px; left: 8px; background: rgba(0,0,0,0.75); color: #fff; font-size: 11px; padding: 3px 7px; border-radius: 6px; font-weight: 500; }
+    .country-badge { position: absolute; top: 8px; right: 8px; background: rgba(255,255,255,0.92); color: #111; font-size: 10px; padding: 2px 6px; border-radius: 6px; font-weight: 600; }
+    .info { padding: 10px; cursor: pointer; }
+    .cat-label { font-size: 10px; color: #888; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 3px; }
+    .item-title { font-size: 13px; font-weight: 700; line-height: 1.3; margin-bottom: 4px; }
+    .item-meta { font-size: 11px; color: #666; }
+    .bottom { padding: 0 10px 10px; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .price-tag { font-size: 11px; font-weight: 700; color: #16a34a; }
+    .add-btn { background: #111; color: #fff; border: none; padding: 6px 10px; border-radius: 8px; font-size: 11px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+    .add-btn.added { background: #16a34a; }
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 20; align-items: flex-end; justify-content: center; }
+    .modal.open { display: flex; }
+    @media (min-width: 600px) { .modal { align-items: center; } }
+    .sheet { background: #fff; width: 100%; max-width: 480px; border-radius: 24px 24px 0 0; padding: 20px; max-height: 90vh; display: flex; flex-direction: column; }
+    @media (min-width: 600px) { .sheet { border-radius: 24px; } }
+    .sheet-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; border-bottom: 1px solid #eee; font-weight: 700; gap: 10px; }
+    .detail-scroll { overflow-y: auto; flex: 1; padding: 14px 0; }
+    .detail-img { width: 100%; max-height: 260px; object-fit: cover; border-radius: 14px; margin-bottom: 14px; }
+    .specs { background: #f8f9fa; border-radius: 12px; padding: 12px; margin-bottom: 14px; display: flex; flex-direction: column; gap: 8px; }
+    .spec-row { display: flex; justify-content: space-between; font-size: 13px; border-bottom: 1px dashed #e5e7eb; padding-bottom: 6px; }
+    .spec-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .spec-key { color: #666; }
+    .spec-val { font-weight: 600; text-align: right; }
+    .comment-box { background: #fffbeb; border: 1px solid #fef3c7; border-radius: 12px; padding: 12px; font-size: 13px; line-height: 1.45; color: #333; white-space: pre-line; }
+    .comment-title { font-size: 11px; font-weight: 700; color: #b45309; text-transform: uppercase; margin-bottom: 4px; }
+    .cart-item { display: flex; justify-content: space-between; align-items: center; background: #f5f5f7; padding: 10px; border-radius: 12px; margin-bottom: 8px; font-size: 13px; }
+    .ask-btn { width: 100%; background: #2563eb; color: #fff; border: none; padding: 14px; border-radius: 14px; font-size: 14px; font-weight: 600; margin-top: 12px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <div>
+        <div class="title">ArBuZzIk</div>
+        <div class="subtitle">М'ясна продукція • Сири • Соління</div>
+      </div>
+      <div class="top-actions">
+        <button class="contact-btn" onclick="openManager('Вітаю! Надішліть, будь ласка, актуальний прайс-лист.')">
+          @alex21web
+        </button>
+        <button class="list-btn" onclick="toggleList(true)">
+          📋 Запит (<span id="count">0</span>)
+        </button>
+      </div>
+    </div>
+    <input type="text" id="search" class="search" placeholder="Пошук: ковбаса, сосиски, моцарела, гауда, 1 кг..." oninput="render()">
+    <div class="sections" id="sections"></div>
+    <div class="subcats" id="subcats"></div>
+  </header>
+
+  <main class="grid" id="grid"></main>
+  <!-- Розгорнута картка товару -->
+  <div class="modal" id="detail-modal" onclick="if(event.target===this) closeDetail()">
+    <div class="sheet">
+      <div class="sheet-head">
+        <span id="detail-title" style="font-size:15px;">Товар</span>
+        <button onclick="closeDetail()" style="border:none;background:none;color:#888;font-size:14px;cursor:pointer;">Закрити</button>
+      </div>
+      <div class="detail-scroll" id="detail-body"></div>
+      <button class="ask-btn" id="detail-add-btn">+ Додати до списку запиту</button>
+    </div>
+  </div>
+
+  <!-- Список позицій для запиту -->
+  <div class="modal" id="list-modal" onclick="if(event.target===this) toggleList(false)">
+    <div class="sheet">
+      <div class="sheet-head">
+        <span>Обрані позиції</span>
+        <button onclick="toggleList(false)" style="border:none;background:none;color:#888;font-size:14px;cursor:pointer;">Закрити</button>
+      </div>
+      <div class="detail-scroll" id="inquiry-list"></div>
+      <div id="list-footer" style="border-top:1px solid #eee;padding-top:10px;">
+        <div style="font-size:12px;color:#666;margin-bottom:8px;">
+          Надішліть список менеджеру <b>@alex21web</b> для уточнення актуальних цін та оформлення замовлення:
+        </div>
+        <button class="ask-btn" style="margin-top:0;" onclick="sendInquiry()">Надіслати список менеджеру</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const managerUsername = 'alex21web';
+    let products = [];
+    let selectedSection = 'Усі';
+    let selectedSubcat = 'Усі';
+    let isSubExpanded = false;
+    let inquiryList = [];
+
+    if (window.Telegram && window.Telegram.WebApp) {
+      window.Telegram.WebApp.ready();
+      window.Telegram.WebApp.expand();
+    }
+
+    async function loadProducts() {
+      try {
+        const res = await fetch('products.json');
+        products = await res.json();
+        renderNav();
+        render();
+      } catch (e) {
+        document.getElementById('grid').innerHTML = '<p style="grid-column:1/-1;text-align:center;padding:30px;color:#666;">Запустіть через локальний сервер: python -m http.server 8000</p>';
+      }
+    }
+
+    function renderNav() {
+      const preferredOrder = ['М\'ясна продукція', 'Сири', 'Соління та закуски', 'Інше'];
+      const existingSections = [...new Set(products.map(p => p.section || 'Інше'))];
+      existingSections.sort((a, b) => {
+        const ia = preferredOrder.indexOf(a);
+        const ib = preferredOrder.indexOf(b);
+        return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+      });
+
+      const sections = ['Усі', ...existingSections];
+      document.getElementById('sections').innerHTML = sections.map(sec => {
+        const isActive = sec === selectedSection;
+        const subItems = sec !== 'Усі' ? [...new Set(products.filter(p => p.section === sec).map(p => p.category))] : [];
+        const hasSubs = subItems.length > 1;
+        const arrow = (isActive && hasSubs) ? (isSubExpanded ? ' ▲' : ' ▼') : (hasSubs ? ' ▾' : '');
+        const safeSec = sec.replace(/'/g, "\\'");
+        return `<button class="sec-btn ${isActive ? 'active' : ''}" onclick="toggleSection('${safeSec}')">${sec}<span class="sec-arrow">${arrow}</span></button>`;
+      }).join('');
+
+      const subBox = document.getElementById('subcats');
+      if (selectedSection !== 'Усі' && isSubExpanded) {
+        const subs = [...new Set(products.filter(p => p.section === selectedSection).map(p => p.category))];
+        if (subs.length > 1) {
+          subBox.innerHTML = subs.map(sub => {
+            const safeSub = sub.replace(/'/g, "\\'");
+            return `<button class="sub-btn ${sub === selectedSubcat ? 'active' : ''}" onclick="selectSubcat('${safeSub}')">${sub}</button>`;
+          }).join('');
+          subBox.classList.add('open');
+          return;
+        }
+      }
+      subBox.classList.remove('open');
+      subBox.innerHTML = '';
+    }
+
+    function toggleSection(sec) {
+      if (sec === 'Усі') {
+        selectedSection = 'Усі';
+        selectedSubcat = 'Усі';
+        isSubExpanded = false;
+      } else if (selectedSection === sec) {
+        // Повторне натискання: згортає/розгортає підкатегорії та показує весь розділ
+        isSubExpanded = !isSubExpanded;
+        selectedSubcat = 'Усі';
+      } else {
+        // Перше натискання: відкриває розділ і розгортає підкатегорії
+        selectedSection = sec;
+        selectedSubcat = 'Усі';
+        isSubExpanded = true;
+      }
+      renderNav();
+      render();
+    }
+
+    function selectSubcat(sub) {
+      selectedSubcat = (selectedSubcat === sub) ? 'Усі' : sub;
+      renderNav();
+      render();
+    }
+
+    function render() {
+      const q = document.getElementById('search').value.toLowerCase();
+      const filtered = products.filter(p => {
+        const matchSec = selectedSection === 'Усі' || p.section === selectedSection;
+        const matchSub = selectedSubcat === 'Усі' || p.category === selectedSubcat;
+        const searchable = `${p.title} ${p.section} ${p.category} ${p.brand} ${p.country} ${p.weight} ${p.comment}`.toLowerCase();
+        return matchSec && matchSub && searchable.includes(q);
+      });
+
+      document.getElementById('grid').innerHTML = filtered.map(p => {
+        const inList = inquiryList.find(x => x.id === p.id);
+        return `
+          <div class="card">
+            <div>
+              <div class="img-box" onclick="openDetail(${p.id})">
+                <img src="${p.image}" alt="${p.title}" loading="lazy">
+                ${p.weight ? `<span class="badge">⚖️ ${p.weight}</span>` : ''}
+                ${p.country ? `<span class="country-badge">${p.country}</span>` : ''}
+              </div>
+              <div class="info" onclick="openDetail(${p.id})">
+                <div class="cat-label">${p.category}</div>
+                <div class="item-title">${p.title}</div>
+                <div class="item-meta">${p.brand || p.packaging || ''}</div>
+              </div>
+            </div>
+            <div class="bottom">
+              <span class="price-tag">${p.price ? p.price : 'В наявності'}</span>
+              <button class="add-btn ${inList ? 'added' : ''}" onclick="addToInquiry(${p.id})">
+                ${inList ? '✓ У списку (' + inList.qty + ')' : '+ У запит'}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openDetail(id) {
+      const p = products.find(x => x.id === id);
+      if (!p) return;
+
+      document.getElementById('detail-title').innerText = p.title;
+
+      const specs = [
+        { k: 'Розділ', v: p.section },
+        { k: 'Категорія', v: p.category },
+        { k: 'Торгова марка', v: p.brand },
+        { k: 'Країна', v: p.country },
+        { k: 'Вага / Фасування', v: p.weight },
+        { k: 'Жирність', v: p.fat },
+        { k: 'Пакування', v: p.packaging },
+        { k: 'Ціна', v: p.price || 'За запитом у прайсі' }
+      ].filter(row => row.v);
+
+      const specsHtml = specs.map(s => `
+        <div class="spec-row">
+          <span class="spec-key">${s.k}</span>
+          <span class="spec-val">${s.v}</span>
+        </div>
+      `).join('');
+
+      const commentHtml = p.comment ? `
+        <div class="comment-box">
+          <div class="comment-title">Опис та рекомендації</div>
+          ${p.comment}
+        </div>
+      ` : '';
+
+      document.getElementById('detail-body').innerHTML = `
+        <img src="${p.image}" class="detail-img" alt="${p.title}">
+        <div class="specs">${specsHtml}</div>
+        ${commentHtml}
+      `;
+
+      document.getElementById('detail-add-btn').onclick = () => {
+        addToInquiry(p.id);
+        closeDetail();
+      };
+
+      document.getElementById('detail-modal').classList.add('open');
+    }
+
+    function closeDetail() {
+      document.getElementById('detail-modal').classList.remove('open');
+    }
+
+    function updateCount() {
+      const totalQty = inquiryList.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('count').innerText = totalQty;
+    }
+
+    function addToInquiry(id) {
+      const existing = inquiryList.find(x => x.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        const item = products.find(p => p.id === id);
+        if (item) inquiryList.push({ ...item, qty: 1 });
+      }
+      updateCount();
+      render();
+    }
+
+    function changeQty(id, delta) {
+      const idx = inquiryList.findIndex(x => x.id === id);
+      if (idx === -1) return;
+      inquiryList[idx].qty += delta;
+      if (inquiryList[idx].qty <= 0) {
+        inquiryList.splice(idx, 1);
+      }
+      updateCount();
+      renderList();
+      render();
+    }
+
+    function toggleList(open) {
+      document.getElementById('list-modal').classList.toggle('open', open);
+      if (open) renderList();
+    }
+
+      function renderList() {
+      const list = document.getElementById('inquiry-list');
+      const footer = document.getElementById('list-footer');
+      if (inquiryList.length === 0) {
+        list.innerHTML = '<p style="text-align:center;color:#888;padding:30px 0;font-size:14px;">Список поки порожній. Додайте потрібні позиції з каталогу.</p>';
+        footer.style.display = 'none';
+        return;
+      }
+      footer.style.display = 'block';
+      list.innerHTML = inquiryList.map(item => `
+        <div class="cart-item">
+          <div style="flex:1;padding-right:8px;">
+            <div style="font-weight:600;">${item.title}</div>
+            <div style="color:#666;font-size:12px;">${[item.brand, item.weight].filter(Boolean).join(' • ')}</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;">
+            <button onclick="changeQty(${item.id}, -1)" style="width:24px;height:24px;border-radius:6px;border:1px solid #ddd;background:#fff;font-weight:700;">-</button>
+            <span style="font-size:13px;font-weight:600;min-width:16px;text-align:center;">${item.qty}</span>
+            <button onclick="changeQty(${item.id}, 1)" style="width:24px;height:24px;border-radius:6px;border:1px solid #ddd;background:#fff;font-weight:700;">+</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function sendInquiry() {
+      const lines = inquiryList.map((item, i) => {
+        const meta = [item.brand, item.weight].filter(Boolean).join(', ');
+        return `${i + 1}. ${item.title}${meta ? ' (' + meta + ')' : ''} — ${item.qty} шт.`;
+      });
+      const text = `Вітаю! Цікавить актуальна ціна та наявність за такими позиціями:\n\n${lines.join('\n')}`;
+      openManager(text);
+    }
+
+    function openManager(text) {
+      const baseUrl = 'https:/' + '/t.me/' + managerUsername + '?text=';
+      const url = baseUrl + encodeURIComponent(text);
+      if (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.openTelegramLink) {
+        window.Telegram.WebApp.openTelegramLink(url);
+      } else {
+        window.open(url, '_blank');
+      }
+    }
+
+    loadProducts();
+  </script>
+</body>
+</html>

@@ -1,0 +1,4201 @@
+[
+  {
+    "id": 581,
+    "title": "Крем-сир Польща",
+    "section": "Сири",
+    "category": "Крем-сири та плавлені",
+    "weight": "1 кг",
+    "brand": "ТМ Млечарня",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Аналог Філадельфії",
+    "image": "photos/photo_1@08-01-2026_11-24-39.jpg",
+    "images": [
+      "photos/photo_1@08-01-2026_11-24-39.jpg"
+    ]
+  },
+  {
+    "id": 739,
+    "title": "Крем сир Creamland",
+    "section": "Сири",
+    "category": "Крем-сири та плавлені",
+    "weight": "2 кг",
+    "brand": "ТМ Hochland",
+    "country": "Польща 🇵🇱",
+    "fat": "Жирність 59 %",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_2@08-01-2026_11-24-59.jpg",
+    "images": [
+      "photos/photo_2@08-01-2026_11-24-59.jpg"
+    ]
+  },
+  {
+    "id": 583,
+    "title": "Крем сир Філадельфія",
+    "section": "Сири",
+    "category": "Крем-сири та плавлені",
+    "weight": "125 г",
+    "brand": "",
+    "country": "Польща 🇵🇱",
+    "fat": "Жирність 21.5 %",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_3@08-01-2026_11-25-35.jpg",
+    "images": [
+      "photos/photo_3@08-01-2026_11-25-35.jpg"
+    ]
+  },
+  {
+    "id": 675,
+    "title": "Топ продажів 🔥🔥🔥",
+    "section": "М'ясна продукція",
+    "category": "Варені та варено-копчені",
+    "weight": "2 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Ковбаса Лікарська   УМК\nНатуральний міхур\nВарена\nВищий ґатунок",
+    "image": "photos/photo_4@08-01-2026_11-26-34.jpg",
+    "images": [
+      "photos/photo_4@08-01-2026_11-26-34.jpg"
+    ]
+  },
+  {
+    "id": 608,
+    "title": "Варена Дитяча",
+    "section": "М'ясна продукція",
+    "category": "Варені та варено-копчені",
+    "weight": "+-1,3 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "З вершками\nСорт Вищий",
+    "image": "photos/photo_5@08-01-2026_11-27-11.jpg",
+    "images": [
+      "photos/photo_5@08-01-2026_11-27-11.jpg"
+    ]
+  },
+  {
+    "id": 913,
+    "title": "Топ продажів",
+    "section": "М'ясна продукція",
+    "category": "Варені та варено-копчені",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "\nВарені ковбаси від ТМ Українській мʼясокомбінат",
+    "image": "photos/photo_320@25-06-2026_13-17-39.jpg",
+    "images": [
+      "photos/photo_320@25-06-2026_13-17-39.jpg"
+    ]
+  },
+  {
+    "id": 940,
+    "title": "Камамбер для запікання з соусов із журавлини",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "350 гр",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_7@20-01-2026_14-57-58.jpg",
+    "images": [
+      "photos/photo_7@20-01-2026_14-57-58.jpg"
+    ]
+  },
+  {
+    "id": 590,
+    "title": "Балик посольский з часником та чорним перцем",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.9 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_8@29-01-2026_10-08-04.jpg",
+    "images": [
+      "photos/photo_8@29-01-2026_10-08-04.jpg"
+    ]
+  },
+  {
+    "id": 591,
+    "title": "Ковбаса Угорська",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.4",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Без уп",
+    "image": "photos/photo_9@29-01-2026_10-08-25.jpg",
+    "images": [
+      "photos/photo_9@29-01-2026_10-08-25.jpg"
+    ]
+  },
+  {
+    "id": 592,
+    "title": "Бастурма Яловича",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сировя’лена",
+    "image": "photos/photo_10@29-01-2026_10-09-22.jpg",
+    "images": [
+      "photos/photo_10@29-01-2026_10-09-22.jpg"
+    ]
+  },
+  {
+    "id": 599,
+    "title": "Балик свинний",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сировя’лений",
+    "image": "photos/photo_17@29-01-2026_10-11-15.jpg",
+    "images": [
+      "photos/photo_17@29-01-2026_10-11-15.jpg"
+    ]
+  },
+  {
+    "id": 594,
+    "title": "Ковбаса Свинна філейна",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.4 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Копчена\nНатуральна оболонка\nСклад :мясо свинини вищого ґатунку 95%( Балик )\nСало хребтове 3%\nСпеції 2 %(сіль,часник,перець чорний )",
+    "image": "photos/photo_12@29-01-2026_10-10-09.jpg",
+    "images": [
+      "photos/photo_12@29-01-2026_10-10-09.jpg"
+    ]
+  },
+  {
+    "id": 747,
+    "title": "Грудинка Свинна",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.3 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Копчена",
+    "image": "photos/photo_159@31-03-2026_13-07-29.jpg",
+    "images": [
+      "photos/photo_159@31-03-2026_13-07-29.jpg"
+    ]
+  },
+  {
+    "id": 598,
+    "title": "Ковбаса Равлик свинний",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Запечений\nНатуральна оболонка",
+    "image": "photos/photo_16@29-01-2026_10-10-46.jpg",
+    "images": [
+      "photos/photo_16@29-01-2026_10-10-46.jpg"
+    ]
+  },
+  {
+    "id": 717,
+    "title": "Ковбаса Куряча Філейна",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.5 кг",
+    "brand": "Тм крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_129@23-03-2026_20-35-18.jpg",
+    "images": [
+      "photos/photo_129@23-03-2026_20-35-18.jpg"
+    ]
+  },
+  {
+    "id": 601,
+    "title": "Стегно Куряче",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Копчені",
+    "image": "photos/photo_19@29-01-2026_10-11-58.jpg",
+    "images": [
+      "photos/photo_19@29-01-2026_10-11-58.jpg"
+    ]
+  },
+  {
+    "id": 602,
+    "title": "Ковбаса Равлик курячий",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Запечений\nНатуральна оболонка",
+    "image": "photos/photo_20@29-01-2026_10-12-38.jpg",
+    "images": [
+      "photos/photo_20@29-01-2026_10-12-38.jpg"
+    ]
+  },
+  {
+    "id": 603,
+    "title": "Реберця м’ясні",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.8 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Копчені",
+    "image": "photos/photo_21@29-01-2026_10-13-03.jpg",
+    "images": [
+      "photos/photo_21@29-01-2026_10-13-03.jpg"
+    ]
+  },
+  {
+    "id": 728,
+    "title": "Сальтисон Язиковий",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "3 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_140@23-03-2026_20-39-45.jpg",
+    "images": [
+      "photos/photo_140@23-03-2026_20-39-45.jpg"
+    ]
+  },
+  {
+    "id": 606,
+    "title": "Шийка по домашньому",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.2 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Копчена",
+    "image": "photos/photo_24@29-01-2026_10-13-40.jpg",
+    "images": [
+      "photos/photo_24@29-01-2026_10-13-40.jpg"
+    ]
+  },
+  {
+    "id": 715,
+    "title": "Рулет Карпатський",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "2 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_127@23-03-2026_20-34-24.jpg",
+    "images": [
+      "photos/photo_127@23-03-2026_20-34-24.jpg"
+    ]
+  },
+  {
+    "id": 611,
+    "title": "Рулет з мʼяса качки запечений з грибами",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.8 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_29@02-02-2026_15-15-40.jpg",
+    "images": [
+      "photos/photo_29@02-02-2026_15-15-40.jpg"
+    ]
+  },
+  {
+    "id": 845,
+    "title": "Мʼясо качки",
+    "section": "М'ясна продукція",
+    "category": "Варені та варено-копчені",
+    "weight": "0.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "\nВарено-копчене",
+    "image": "photos/photo_30@02-02-2026_15-43-04.jpg",
+    "images": [
+      "photos/photo_30@02-02-2026_15-43-04.jpg"
+    ]
+  },
+  {
+    "id": 613,
+    "title": "Ковбаска \"Мацик\"",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "+-0,3 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сиров'ялена, сорт Вищий\nВиготовлена із шиї свинячої\nP.s. продукт в'ялиться за особливою технологією у бараньому пузирі, смак виходить дійсно неперевершений. Мені особисто чимось  нагадало Хамон... Рекомендуємо!!!",
+    "image": "photos/photo_31@03-02-2026_11-17-04.jpg",
+    "images": [
+      "photos/photo_31@03-02-2026_11-17-04.jpg"
+    ]
+  },
+  {
+    "id": 839,
+    "title": "Сиров'ялена ковбаска від УМК преміум якості!!!",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "+-0,250 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Пармеджано\nЗ сиром Пармезан\nСорт Вищий",
+    "image": "photos/photo_32@03-02-2026_11-17-37.jpg",
+    "images": [
+      "photos/photo_32@03-02-2026_11-17-37.jpg"
+    ]
+  },
+  {
+    "id": 836,
+    "title": "Ковбаса  \"Прем'єра\"",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "+-0,3 кг/шт",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сирокопчена\nГатунок Вищий",
+    "image": "photos/photo_33@03-02-2026_11-18-41.jpg",
+    "images": [
+      "photos/photo_33@03-02-2026_11-18-41.jpg"
+    ]
+  },
+  {
+    "id": 876,
+    "title": "Неймовірний смак і якість!!!",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "+-0,5 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Дуже рекомендую!!!\nКовбаса \"Бризола\"\nСиров'ялена\nІталійський делікатес\nСорт Вищий",
+    "image": "photos/photo_34@03-02-2026_11-19-35.jpg",
+    "images": [
+      "photos/photo_34@03-02-2026_11-19-35.jpg"
+    ]
+  },
+  {
+    "id": 773,
+    "title": "Рекомендуємо і Вам спробувати!!!",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "+-0,250 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум упаковка",
+    "price": "",
+    "comment": "Шийка Королівська\nСирокопчена\nГатунок Вищий\nПреміум якості",
+    "image": "photos/photo_35@03-02-2026_11-20-22.jpg",
+    "images": [
+      "photos/photo_35@03-02-2026_11-20-22.jpg"
+    ]
+  },
+  {
+    "id": 618,
+    "title": "Шинка \"Елітна\"",
+    "section": "М'ясна продукція",
+    "category": "Варені та варено-копчені",
+    "weight": "+-1,5 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Упак вакуум",
+    "price": "",
+    "comment": "Варено-копчена\nНатуральна синюга\nСорт Вищий\nP.s. дуже смачна і якісна!\nРекомендуємо!!!\nПреміум якості",
+    "image": "photos/photo_36@03-02-2026_11-20-53.jpg",
+    "images": [
+      "photos/photo_36@03-02-2026_11-20-53.jpg"
+    ]
+  },
+  {
+    "id": 813,
+    "title": "Mlekovita Йогурт натуральний Грецький 10% 400 г",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "400 г",
+    "brand": "",
+    "country": "",
+    "fat": "10%",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_37@11-02-2026_15-56-57.jpg",
+    "images": [
+      "photos/photo_37@11-02-2026_15-56-57.jpg"
+    ]
+  },
+  {
+    "id": 812,
+    "title": "Кулінарні вершки",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "",
+    "brand": "ТМ Cremio пак",
+    "country": "",
+    "fat": "Жирність 25 %",
+    "packaging": "",
+    "price": "",
+    "comment": "Рослинні\nОбʼєм 1л",
+    "image": "photos/photo_38@11-02-2026_15-57-17.jpg",
+    "images": [
+      "photos/photo_38@11-02-2026_15-57-17.jpg"
+    ]
+  },
+  {
+    "id": 951,
+    "title": "Грецький салат Good milk",
+    "section": "Соління та закуски",
+    "category": "Соління та салати",
+    "weight": "2.2 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Пл.відро",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_39@11-02-2026_16-01-17.jpg",
+    "images": [
+      "photos/photo_39@11-02-2026_16-01-17.jpg"
+    ]
+  },
+  {
+    "id": 965,
+    "title": "Сир Конесер",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "3 кг",
+    "brand": "ТМ Ryki",
+    "country": "Польща 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "323грн",
+    "comment": "",
+    "image": "photos/photo_40@11-02-2026_16-01-44.jpg",
+    "images": [
+      "photos/photo_40@11-02-2026_16-01-44.jpg"
+    ]
+  },
+  {
+    "id": 946,
+    "title": "Сир Королівський",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "4.5 кг",
+    "brand": "ТМ Sierpc",
+    "country": "Польща",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_53@13-02-2026_11-01-03.jpg",
+    "images": [
+      "photos/photo_53@13-02-2026_11-01-03.jpg"
+    ]
+  },
+  {
+    "id": 824,
+    "title": "Сир Маасдам",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "7.5 кг (можно половину )",
+    "brand": "ТМ Ryki",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "249 грн 🔥🔥🔥",
+    "comment": "Брус\nКількість обмежена\nВстигніть замовити 🤝",
+    "image": "photos/photo_173@02-04-2026_12-09-37.jpg",
+    "images": [
+      "photos/photo_173@02-04-2026_12-09-37.jpg"
+    ]
+  },
+  {
+    "id": 961,
+    "title": "Сир Гауда",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "13 кг",
+    "brand": "ТМ Jack Cheese",
+    "country": "Нідерланди 🇳🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "347.5 грн",
+    "comment": "",
+    "image": "photos/photo_43@11-02-2026_16-18-38.jpg",
+    "images": [
+      "photos/photo_43@11-02-2026_16-18-38.jpg"
+    ]
+  },
+  {
+    "id": 626,
+    "title": "Сардельки БУРЖУЙ першого сорту в/уп 1,3кг (Ові-кол)",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1,3кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сардельки «Буржуй»  — це поєднання якісної сировини та збалансованого смаку. Вони мають ніжну консистенцію й вирізняються приємною м’ясною насиченістю. Чудовий варіант для швидких страв, сніданків та ситних обідів",
+    "image": "photos/photo_44@11-02-2026_17-14-28.jpg",
+    "images": [
+      "photos/photo_44@11-02-2026_17-14-28.jpg"
+    ]
+  },
+  {
+    "id": 627,
+    "title": "Сардельки ДОКТОРСЬКІ вищий сорт в/уп 1,3кг (Ові-кол)",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1,3кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Ніжні сардельки «Докторські», виготовлені за класичною рецептурою з добірного м’яса. Мають м’яку, соковиту текстуру, приємний вершково-м’ясний смак та делікатний аромат. Ідеально підходять для щоденного раціону, швидкого приготування та страв для всієї родини.",
+    "image": "photos/photo_45@11-02-2026_17-15-49.jpg",
+    "images": [
+      "photos/photo_45@11-02-2026_17-15-49.jpg"
+    ]
+  },
+  {
+    "id": 628,
+    "title": "Ковбаса «Горіхова» н/к",
+    "section": "М'ясна продукція",
+    "category": "Напівкопчені ковбаси",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "\nцелюлоза, газ/уп, ~1,3 кг\n(УМК)\nнасичений м’ясний смак\nвиразна текстура, без зайвого\nідеально для нарізки та бутербродів",
+    "image": "photos/photo_46@11-02-2026_17-17-11.jpg",
+    "images": [
+      "photos/photo_46@11-02-2026_17-17-11.jpg"
+    ]
+  },
+  {
+    "id": 825,
+    "title": "Сир Маасдамер",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "3 кг",
+    "brand": "ТМ Madeta",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "🔥🔥🔥 275 грн за кг",
+    "comment": "Чехія 🇨🇿\nБрус\nКількість обмежена",
+    "image": "photos/photo_48@12-02-2026_13-01-06.jpg",
+    "images": [
+      "photos/photo_48@12-02-2026_13-01-06.jpg"
+    ]
+  },
+  {
+    "id": 832,
+    "title": "Сир Cesar з блакитною пліснявою",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "3 кг",
+    "brand": "ТМ Madeta",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "🇨🇿 Чехія",
+    "image": "photos/photo_49@12-02-2026_13-03-58.jpg",
+    "images": [
+      "photos/photo_49@12-02-2026_13-03-58.jpg"
+    ]
+  },
+  {
+    "id": 690,
+    "title": "Солонина домашня з часником та чорним перцем",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "3 кг",
+    "brand": "ТМ Крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_50@12-02-2026_14-27-02.jpg",
+    "images": [
+      "photos/photo_50@12-02-2026_14-27-02.jpg"
+    ]
+  },
+  {
+    "id": 633,
+    "title": "Солонина домашня з паприкою",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "3 кг",
+    "brand": "Тм Крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_51@12-02-2026_14-27-54.jpg",
+    "images": [
+      "photos/photo_51@12-02-2026_14-27-54.jpg"
+    ]
+  },
+  {
+    "id": 634,
+    "title": "Всі хто питав,доступне до замовлення",
+    "section": "Сири",
+    "category": "Крем-сири та плавлені",
+    "weight": "300 грам",
+    "brand": "ТМ Milbona",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Крем сир класичний",
+    "image": "photos/photo_52@13-02-2026_10-59-37.jpg",
+    "images": [
+      "photos/photo_52@13-02-2026_10-59-37.jpg"
+    ]
+  },
+  {
+    "id": 823,
+    "title": "Сир Серенада",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1.5 кг",
+    "brand": "ТМ Spomlek",
+    "country": "Польща",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_54@13-02-2026_11-01-28.jpg",
+    "images": [
+      "photos/photo_54@13-02-2026_11-01-28.jpg"
+    ]
+  },
+  {
+    "id": 969,
+    "title": "Моцарелла",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "0.5 кг",
+    "brand": "ТМ Поліська Сироварня",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_55@13-02-2026_11-01-53.jpg",
+    "images": [
+      "photos/photo_55@13-02-2026_11-01-53.jpg"
+    ]
+  },
+  {
+    "id": 971,
+    "title": "Сир Сулугуні Поліська Сироварня",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "0.5",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_56@13-02-2026_11-02-11.jpg",
+    "images": [
+      "photos/photo_56@13-02-2026_11-02-11.jpg"
+    ]
+  },
+  {
+    "id": 974,
+    "title": "Сир Сулугуні ТМ Молочна мрія",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "0.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_57@13-02-2026_11-02-27.jpg",
+    "images": [
+      "photos/photo_57@13-02-2026_11-02-27.jpg"
+    ]
+  },
+  {
+    "id": 640,
+    "title": "Сир Справжній Гауда Ліліпут",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "0.5",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_58@13-02-2026_11-04-15.jpg",
+    "images": [
+      "photos/photo_58@13-02-2026_11-04-15.jpg"
+    ]
+  },
+  {
+    "id": 641,
+    "title": "Сир твердий \"Гауда\" парафін",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "",
+    "brand": "ТМ Самбір",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "50% жиру\nкруг 3 кг",
+    "image": "photos/photo_59@13-02-2026_11-05-27.jpg",
+    "images": [
+      "photos/photo_59@13-02-2026_11-05-27.jpg"
+    ]
+  },
+  {
+    "id": 642,
+    "title": "Сир Справжній Голландський Ліліпут",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "0.5",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_60@13-02-2026_11-07-04.jpg",
+    "images": [
+      "photos/photo_60@13-02-2026_11-07-04.jpg"
+    ]
+  },
+  {
+    "id": 900,
+    "title": "Десерт сирковий Polmlek Capresi збитий полуниця 150г",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "150г",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_61@13-02-2026_19-08-28.jpg",
+    "images": [
+      "photos/photo_61@13-02-2026_19-08-28.jpg"
+    ]
+  },
+  {
+    "id": 901,
+    "title": "Десерт сирковий Polmlek Capresi збитий яблуко та родзинки 150г",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "150г",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_62@13-02-2026_19-09-01.jpg",
+    "images": [
+      "photos/photo_62@13-02-2026_19-09-01.jpg"
+    ]
+  },
+  {
+    "id": 902,
+    "title": "Десерт сирковий Polmlek Capresi збитий горіховий  150г",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "150г",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_63@13-02-2026_19-09-25.jpg",
+    "images": [
+      "photos/photo_63@13-02-2026_19-09-25.jpg"
+    ]
+  },
+  {
+    "id": 903,
+    "title": "Десерт сирковий Polmlek Capresi збитий шоколад 150г",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "150г",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_64@13-02-2026_19-09-58.jpg",
+    "images": [
+      "photos/photo_64@13-02-2026_19-09-58.jpg"
+    ]
+  },
+  {
+    "id": 846,
+    "title": "Новинка в наявності",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.8 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "\nРулет з мʼяса качки запечений з грибами",
+    "image": "photos/photo_65@19-02-2026_14-57-45.jpg",
+    "images": [
+      "photos/photo_65@19-02-2026_14-57-45.jpg"
+    ]
+  },
+  {
+    "id": 710,
+    "title": "Ковбаса Бельгійська",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "+-0,7 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "\nНапівкопчена\nСорт Вищий",
+    "image": "photos/photo_126@19-03-2026_12-23-26.jpg",
+    "images": [
+      "photos/photo_126@19-03-2026_12-23-26.jpg"
+    ]
+  },
+  {
+    "id": 650,
+    "title": "Сардельки Товстунчик УМК",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Газ уп",
+    "price": "",
+    "comment": "Висший сорт",
+    "image": "photos/photo_68@24-02-2026_13-04-56.jpg",
+    "images": [
+      "photos/photo_68@24-02-2026_13-04-56.jpg"
+    ]
+  },
+  {
+    "id": 651,
+    "title": "Сардельки Докторскі УМК",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Газ уп",
+    "price": "",
+    "comment": "Висший сорт",
+    "image": "photos/photo_69@24-02-2026_13-05-29.jpg",
+    "images": [
+      "photos/photo_69@24-02-2026_13-05-29.jpg"
+    ]
+  },
+  {
+    "id": 652,
+    "title": "Сардельки Яловичі ,",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "+-1.6  кг/упак.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_70@24-02-2026_13-05-52.jpg",
+    "images": [
+      "photos/photo_70@24-02-2026_13-05-52.jpg"
+    ]
+  },
+  {
+    "id": 653,
+    "title": "Сардельки з Сиром",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "2 кг газ/уп(є також малерькі упаковки по 1 кг )",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "\nВід УМК\nДуже смачні)",
+    "image": "photos/photo_71@24-02-2026_13-06-16.jpg",
+    "images": [
+      "photos/photo_71@24-02-2026_13-06-16.jpg"
+    ]
+  },
+  {
+    "id": 654,
+    "title": "Сардельки Лікарскі Гоща",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Газ уп",
+    "price": "",
+    "comment": "Висший сорт",
+    "image": "photos/photo_72@24-02-2026_13-06-52.jpg",
+    "images": [
+      "photos/photo_72@24-02-2026_13-06-52.jpg"
+    ]
+  },
+  {
+    "id": 655,
+    "title": "Сардельки Філейні з телятини УМК",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Газ уп",
+    "price": "",
+    "comment": "Перший сорт",
+    "image": "photos/photo_73@24-02-2026_13-07-14.jpg",
+    "images": [
+      "photos/photo_73@24-02-2026_13-07-14.jpg"
+    ]
+  },
+  {
+    "id": 656,
+    "title": "Сардельки Італійські з Моцареллою",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "1 кг",
+    "brand": "ТМ Пан Велес",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Висший ґатунок",
+    "image": "photos/photo_74@24-02-2026_13-10-20.jpg",
+    "images": [
+      "photos/photo_74@24-02-2026_13-10-20.jpg"
+    ]
+  },
+  {
+    "id": 657,
+    "title": "Сардельки Товстунчик",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "0.9 кг",
+    "brand": "ТМ Ходоровський МК",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Висший ґатунок",
+    "image": "photos/photo_75@24-02-2026_13-14-21.jpg",
+    "images": [
+      "photos/photo_75@24-02-2026_13-14-21.jpg"
+    ]
+  },
+  {
+    "id": 658,
+    "title": "Новинка в наявності Сардельки \"Кроха\"",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "+-1 кг/упак",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сорт Вищий",
+    "image": "photos/photo_76@24-02-2026_13-15-52.jpg",
+    "images": [
+      "photos/photo_76@24-02-2026_13-15-52.jpg"
+    ]
+  },
+  {
+    "id": 865,
+    "title": "Бестселер!!!",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "+-0,6 кг/упак.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сосиски \"Бегемоша\"\nСорт Вищий",
+    "image": "photos/photo_77@24-02-2026_13-16-21.jpg",
+    "images": [
+      "photos/photo_77@24-02-2026_13-16-21.jpg"
+    ]
+  },
+  {
+    "id": 660,
+    "title": "СОСИСКИ ІНДИЧОК ВАР. В.Ґ ФІБРУОЗ ГАЗ/УП 1КГ (УМК)",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1КГ",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_78@24-02-2026_13-16-43.jpg",
+    "images": [
+      "photos/photo_78@24-02-2026_13-16-43.jpg"
+    ]
+  },
+  {
+    "id": 661,
+    "title": "Сосиски філейні з мʼяса птиці",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "2 кг(є також маленькі упаковки по 0.8 кг)",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Перший ґатунок",
+    "image": "photos/photo_79@24-02-2026_13-16-59.jpg",
+    "images": [
+      "photos/photo_79@24-02-2026_13-16-59.jpg"
+    ]
+  },
+  {
+    "id": 864,
+    "title": "СОСИСКИ ФІЛЕЙНІ ПІДКОПЧЕНІ ВАР. 1Ґ ПОЛІАМІД ГАЗ/УП 1,3КГ (ОВІ-КОЛ)",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1,3КГ",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_80@24-02-2026_13-17-18.jpg",
+    "images": [
+      "photos/photo_80@24-02-2026_13-17-18.jpg"
+    ]
+  },
+  {
+    "id": 863,
+    "title": "Сосиски \"Хот-Дог Молочний\"",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "+-1 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сорт Вищий\np.s. якісна сосиска по супер ціні 🤝",
+    "image": "photos/photo_81@24-02-2026_13-17-36.jpg",
+    "images": [
+      "photos/photo_81@24-02-2026_13-17-36.jpg"
+    ]
+  },
+  {
+    "id": 862,
+    "title": "СОСИСКИ ТРОЄ ПОРОСЯТ ВАР. В.Ґ ЦЕЛОФАН ГАЗ.УП 0,95КГ (УМК)",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "0,95КГ",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_82@24-02-2026_13-17-54.jpg",
+    "images": [
+      "photos/photo_82@24-02-2026_13-17-54.jpg"
+    ]
+  },
+  {
+    "id": 861,
+    "title": "СОСИСКИ СПЕЦЗАМОВЛЕННЯ ВАР. В.Ґ ПОЛІАМІД ГАЗ/УП 1,3КГ (ОВІ-КОЛ)",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1,3КГ",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_83@24-02-2026_13-18-13.jpg",
+    "images": [
+      "photos/photo_83@24-02-2026_13-18-13.jpg"
+    ]
+  },
+  {
+    "id": 859,
+    "title": "В наявності Новинка і по дуже смачній ціні",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "упаковки 1.3 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сосиски з вершковим маслом\nУкраїнський Мʼясокомбінат\nВищий ґатунок\nГаз",
+    "image": "photos/photo_85@24-02-2026_13-19-21.jpg",
+    "images": [
+      "photos/photo_85@24-02-2026_13-19-21.jpg"
+    ]
+  },
+  {
+    "id": 858,
+    "title": "СОСИСКИ ЕЛІТНІ ВАР. В.Ґ ЧЕРЕВА ГАЗ/УП 1,3КГ (ОВІ-КОЛ)",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1,3КГ",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_86@24-02-2026_13-19-36.jpg",
+    "images": [
+      "photos/photo_86@24-02-2026_13-19-36.jpg"
+    ]
+  },
+  {
+    "id": 857,
+    "title": "СОСИСКИ ВІДЕНСЬКІ ВАР. 1Ґ ПОЛІАМІД ТЕРМО/УП 1,1КГ (ГАЯР)",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1,1КГ",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_87@24-02-2026_13-19-59.jpg",
+    "images": [
+      "photos/photo_87@24-02-2026_13-19-59.jpg"
+    ]
+  },
+  {
+    "id": 856,
+    "title": "СОСИСКИ ХОТ-ДОГ ГОЛЛАНДСЬКИЙ ВАР. В.Ґ ПОЛІАМІД ГАЗ/УП 1,1КГ (УМК)",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "1,1КГ",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_88@24-02-2026_13-20-14.jpg",
+    "images": [
+      "photos/photo_88@24-02-2026_13-20-14.jpg"
+    ]
+  },
+  {
+    "id": 855,
+    "title": "СОСИСКИ ЯЛОВИЧІ ВАР. 1Ґ ФІБРУОЗ ГАЗ/УП 0,65КГ (УМК)",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "0,65КГ",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_89@24-02-2026_13-26-02.jpg",
+    "images": [
+      "photos/photo_89@24-02-2026_13-26-02.jpg"
+    ]
+  },
+  {
+    "id": 854,
+    "title": "Сосиски \"Каприз\"",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "+-0,7 кг/упак.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сорт Вищий\np.s. ідеальні сосиски для Вашого повсякденного столу! Дуже рекомендую!!!",
+    "image": "photos/photo_90@24-02-2026_13-26-24.jpg",
+    "images": [
+      "photos/photo_90@24-02-2026_13-26-24.jpg"
+    ]
+  },
+  {
+    "id": 853,
+    "title": "Сосиски Віденські міні",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "+-0,5 кг/упак",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сорт Вищий\nP.s. супер якость!!!\nМожна навіть діткам з 3х років!!!",
+    "image": "photos/photo_91@24-02-2026_13-26-50.jpg",
+    "images": [
+      "photos/photo_91@24-02-2026_13-26-50.jpg"
+    ]
+  },
+  {
+    "id": 674,
+    "title": "Сосиски Товстунчик Гоща",
+    "section": "М'ясна продукція",
+    "category": "Сосиски та сардельки",
+    "weight": "0.7 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Газ уп",
+    "price": "",
+    "comment": "Висший сорт",
+    "image": "photos/photo_92@24-02-2026_13-27-08.jpg",
+    "images": [
+      "photos/photo_92@24-02-2026_13-27-08.jpg"
+    ]
+  },
+  {
+    "id": 678,
+    "title": "Ковбаса Лікарська",
+    "section": "М'ясна продукція",
+    "category": "Варені та варено-копчені",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Є у вакуумі по 2 кг і також ціла без упаковки на 5-6 кг",
+    "price": "",
+    "comment": "Натуральна Синюга\nВищий ґатунок",
+    "image": "photos/photo_95@24-02-2026_13-34-52.jpg",
+    "images": [
+      "photos/photo_95@24-02-2026_13-34-52.jpg"
+    ]
+  },
+  {
+    "id": 679,
+    "title": "Ковбаса Любима  УМК",
+    "section": "М'ясна продукція",
+    "category": "Варені та варено-копчені",
+    "weight": "2 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Натуральний міхур\nВарена\nВищий ґатунок",
+    "image": "photos/photo_96@24-02-2026_13-35-12.jpg",
+    "images": [
+      "photos/photo_96@24-02-2026_13-35-12.jpg"
+    ]
+  },
+  {
+    "id": 680,
+    "title": "Нове надходження ✅ Любительська ДСТУ",
+    "section": "М'ясна продукція",
+    "category": "Варені та варено-копчені",
+    "weight": "+- 5 кг/шт",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Натуральна синюга\nСорт Вищий\nБез упаковки\nМінімальне замовлення 1/2 шт",
+    "image": "photos/photo_97@24-02-2026_13-37-52.jpg",
+    "images": [
+      "photos/photo_97@24-02-2026_13-37-52.jpg"
+    ]
+  },
+  {
+    "id": 681,
+    "title": "Огірки консервовані",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "0.99 кг",
+    "brand": "ТМ Любава",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Скло",
+    "image": "photos/photo_98@24-02-2026_14-53-21.jpg",
+    "images": [
+      "photos/photo_98@24-02-2026_14-53-21.jpg"
+    ]
+  },
+  {
+    "id": 685,
+    "title": "Горошок консервований зелений",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "420г",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "М б",
+    "image": "photos/photo_102@24-02-2026_15-00-32.jpg",
+    "images": [
+      "photos/photo_102@24-02-2026_15-00-32.jpg"
+    ]
+  },
+  {
+    "id": 684,
+    "title": "Кукурудза  консервована",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "420 г",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "М б",
+    "image": "photos/photo_101@24-02-2026_14-58-37.jpg",
+    "images": [
+      "photos/photo_101@24-02-2026_14-58-37.jpg"
+    ]
+  },
+  {
+    "id": 686,
+    "title": "Томати Гурман очищені у власному соку 430г",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "430г",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "М б",
+    "image": "photos/photo_103@24-02-2026_15-01-36.jpg",
+    "images": [
+      "photos/photo_103@24-02-2026_15-01-36.jpg"
+    ]
+  },
+  {
+    "id": 687,
+    "title": "Ананаси консервовані кільцями",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "TM TOREDO\n0,58 кг",
+    "image": "photos/photo_104@24-02-2026_15-02-33.jpg",
+    "images": [
+      "photos/photo_104@24-02-2026_15-02-33.jpg"
+    ]
+  },
+  {
+    "id": 688,
+    "title": "Маслини с косточкой",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "370 г",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Кополива",
+    "image": "photos/photo_105@24-02-2026_15-04-21.jpg",
+    "images": [
+      "photos/photo_105@24-02-2026_15-04-21.jpg"
+    ]
+  },
+  {
+    "id": 799,
+    "title": "Нове надходження 🔥",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1.5 кг",
+    "brand": "",
+    "country": "Польща 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "По дуже приємній ціні\n288 грн\nСир салямі Серенада",
+    "image": "photos/photo_106@26-02-2026_12-43-22.jpg",
+    "images": [
+      "photos/photo_106@26-02-2026_12-43-22.jpg"
+    ]
+  },
+  {
+    "id": 692,
+    "title": "Всім доброго дня",
+    "section": "Соління та закуски",
+    "category": "Соління та салати",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "У нас новинки\nОчікуємо Соління в понеділок\nСкину асортимент та ціни",
+    "image": "photos/photo_108@26-02-2026_14-40-50.jpg",
+    "images": [
+      "photos/photo_108@26-02-2026_14-40-50.jpg"
+    ]
+  },
+  {
+    "id": 696,
+    "title": "Сир Радамер Spomlek",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "8 кг",
+    "brand": "",
+    "country": "Польша 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Формат Круг",
+    "image": "photos/photo_112@10-03-2026_11-06-42.jpg",
+    "images": [
+      "photos/photo_112@10-03-2026_11-06-42.jpg"
+    ]
+  },
+  {
+    "id": 804,
+    "title": "Сир Цезар",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "4 кг",
+    "brand": "ТМ Ryki",
+    "country": "Польща",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_113@10-03-2026_11-07-59.jpg",
+    "images": [
+      "photos/photo_113@10-03-2026_11-07-59.jpg"
+    ]
+  },
+  {
+    "id": 998,
+    "title": "Сир Едам",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "3 кг",
+    "brand": "ТМ Ryki",
+    "country": "Польща 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_114@10-03-2026_11-08-52.jpg",
+    "images": [
+      "photos/photo_114@10-03-2026_11-08-52.jpg"
+    ]
+  },
+  {
+    "id": 699,
+    "title": "Сир Шостка",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1.8 кг",
+    "brand": "",
+    "country": "Україна 🇺🇦",
+    "fat": "",
+    "packaging": "",
+    "price": "299 грн 🔥🔥🔥",
+    "comment": "",
+    "image": "photos/photo_115@11-03-2026_15-17-16.jpg",
+    "images": [
+      "photos/photo_115@11-03-2026_15-17-16.jpg"
+    ]
+  },
+  {
+    "id": 700,
+    "title": "Сир Шостка Лицар",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1.8 кг",
+    "brand": "",
+    "country": "Україна 🇺🇦",
+    "fat": "",
+    "packaging": "",
+    "price": "299 грн 🔥🔥🔥",
+    "comment": "",
+    "image": "photos/photo_116@11-03-2026_15-17-46.jpg",
+    "images": [
+      "photos/photo_116@11-03-2026_15-17-46.jpg"
+    ]
+  },
+  {
+    "id": 701,
+    "title": "Сир Шостка Голландія",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1.8 кг",
+    "brand": "",
+    "country": "Україна 🇺🇦",
+    "fat": "",
+    "packaging": "",
+    "price": "299 грн 🔥🔥🔥",
+    "comment": "",
+    "image": "photos/photo_117@11-03-2026_15-17-58.jpg",
+    "images": [
+      "photos/photo_117@11-03-2026_15-17-58.jpg"
+    ]
+  },
+  {
+    "id": 702,
+    "title": "Рулет індичий з кунжутом",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_118@12-03-2026_10-45-03.jpg",
+    "images": [
+      "photos/photo_118@12-03-2026_10-45-03.jpg"
+    ]
+  },
+  {
+    "id": 703,
+    "title": "Рулет сирний",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_119@12-03-2026_10-45-49.jpg",
+    "images": [
+      "photos/photo_119@12-03-2026_10-45-49.jpg"
+    ]
+  },
+  {
+    "id": 704,
+    "title": "Качка з Грибами",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.75",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_120@12-03-2026_10-49-09.jpg",
+    "images": [
+      "photos/photo_120@12-03-2026_10-49-09.jpg"
+    ]
+  },
+  {
+    "id": 705,
+    "title": "Сир тостовий Чеддер",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "130 гр",
+    "brand": "ТМ Serenada",
+    "country": "Польща 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Є також Гауда",
+    "image": "photos/photo_121@12-03-2026_14-17-44.jpg",
+    "images": [
+      "photos/photo_121@12-03-2026_14-17-44.jpg"
+    ]
+  },
+  {
+    "id": 1015,
+    "title": "Мікс плавлений 4 сири",
+    "section": "Сири",
+    "category": "Крем-сири та плавлені",
+    "weight": "140 гр",
+    "brand": "ТМ Serenada",
+    "country": "Польща 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_122@12-03-2026_14-19-41.jpg",
+    "images": [
+      "photos/photo_122@12-03-2026_14-19-41.jpg"
+    ]
+  },
+  {
+    "id": 707,
+    "title": "💚Ковбаса КУРХАН з фісташкою сирокопчений вищого гатунку (Еко поле)💚",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0.33 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Справжній шедевр серед сирокопчених виробів. Поєднання відбірного м'яса та цілих фісташок створює вишуканий смак, який неможливо забути.",
+    "image": "photos/photo_123@19-03-2026_11-22-32.jpg",
+    "images": [
+      "photos/photo_123@19-03-2026_11-22-32.jpg"
+    ]
+  },
+  {
+    "id": 708,
+    "title": "💚Ковбаса ЛІКАРСЬКА вищого сорту💚",
+    "section": "М'ясна продукція",
+    "category": "Варені та варено-копчені",
+    "weight": "5 кг Без уп",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Ідеально підходить для дитячого харчування, дієтичних сніданків та просто для душі",
+    "image": "photos/photo_124@19-03-2026_11-23-48.jpg",
+    "images": [
+      "photos/photo_124@19-03-2026_11-23-48.jpg"
+    ]
+  },
+  {
+    "id": 709,
+    "title": "Ковбаса Гетинська з сиром",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.5",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_125@19-03-2026_11-25-13.jpg",
+    "images": [
+      "photos/photo_125@19-03-2026_11-25-13.jpg"
+    ]
+  },
+  {
+    "id": 716,
+    "title": "Балик запечений в фользі",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.8 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_128@23-03-2026_20-34-46.jpg",
+    "images": [
+      "photos/photo_128@23-03-2026_20-34-46.jpg"
+    ]
+  },
+  {
+    "id": 718,
+    "title": "Равлик курячий",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.3 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_130@23-03-2026_20-35-35.jpg",
+    "images": [
+      "photos/photo_130@23-03-2026_20-35-35.jpg"
+    ]
+  },
+  {
+    "id": 719,
+    "title": "Ковбаса печінкова",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.3 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_131@23-03-2026_20-36-06.jpg",
+    "images": [
+      "photos/photo_131@23-03-2026_20-36-06.jpg"
+    ]
+  },
+  {
+    "id": 720,
+    "title": "Балик свиний запечений на грилі",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.8 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_132@23-03-2026_20-36-37.jpg",
+    "images": [
+      "photos/photo_132@23-03-2026_20-36-37.jpg"
+    ]
+  },
+  {
+    "id": 721,
+    "title": "Балик свиний копчений",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.7 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_133@23-03-2026_20-36-56.jpg",
+    "images": [
+      "photos/photo_133@23-03-2026_20-36-56.jpg"
+    ]
+  },
+  {
+    "id": 722,
+    "title": "Реберця свині",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.3 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_134@23-03-2026_20-37-13.jpg",
+    "images": [
+      "photos/photo_134@23-03-2026_20-37-13.jpg"
+    ]
+  },
+  {
+    "id": 723,
+    "title": "Стегна курячі",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_135@23-03-2026_20-37-38.jpg",
+    "images": [
+      "photos/photo_135@23-03-2026_20-37-38.jpg"
+    ]
+  },
+  {
+    "id": 724,
+    "title": "Крильця курячі",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_136@23-03-2026_20-38-01.jpg",
+    "images": [
+      "photos/photo_136@23-03-2026_20-38-01.jpg"
+    ]
+  },
+  {
+    "id": 725,
+    "title": "Равлик свиний запечений",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.3 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_137@23-03-2026_20-38-30.jpg",
+    "images": [
+      "photos/photo_137@23-03-2026_20-38-30.jpg"
+    ]
+  },
+  {
+    "id": 726,
+    "title": "Балик сиров’ялений",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1.5 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_138@23-03-2026_20-39-06.jpg",
+    "images": [
+      "photos/photo_138@23-03-2026_20-39-06.jpg"
+    ]
+  },
+  {
+    "id": 729,
+    "title": "Бастурма",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0.5 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_141@23-03-2026_20-40-09.jpg",
+    "images": [
+      "photos/photo_141@23-03-2026_20-40-09.jpg"
+    ]
+  },
+  {
+    "id": 730,
+    "title": "Курча копчене",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.8 кг",
+    "brand": "ТМ Крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_142@23-03-2026_20-40-40.jpg",
+    "images": [
+      "photos/photo_142@23-03-2026_20-40-40.jpg"
+    ]
+  },
+  {
+    "id": 731,
+    "title": "Солонина в паприці",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "3 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_143@23-03-2026_20-41-38.jpg",
+    "images": [
+      "photos/photo_143@23-03-2026_20-41-38.jpg"
+    ]
+  },
+  {
+    "id": 732,
+    "title": "Солонина з часником та чорним перцем",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "3 кг",
+    "brand": "ТМ крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_144@23-03-2026_20-42-40.jpg",
+    "images": [
+      "photos/photo_144@23-03-2026_20-42-40.jpg"
+    ]
+  },
+  {
+    "id": 733,
+    "title": "Ковбаса Дрогобицька",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.9 кг",
+    "brand": "ТМ Крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_145@24-03-2026_14-09-53.jpg",
+    "images": [
+      "photos/photo_145@24-03-2026_14-09-53.jpg"
+    ]
+  },
+  {
+    "id": 734,
+    "title": "Шийка по домашньому копчена",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1 кг",
+    "brand": "ТМ Крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_146@24-03-2026_14-10-22.jpg",
+    "images": [
+      "photos/photo_146@24-03-2026_14-10-22.jpg"
+    ]
+  },
+  {
+    "id": 1011,
+    "title": "Крем сир Млечарния",
+    "section": "Сири",
+    "category": "Крем-сири та плавлені",
+    "weight": "1 кг",
+    "brand": "ТМ Mlekpol",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_147@26-03-2026_15-01-17.jpg",
+    "images": [
+      "photos/photo_147@26-03-2026_15-01-17.jpg"
+    ]
+  },
+  {
+    "id": 1013,
+    "title": "Крем сир Do Sushi",
+    "section": "Сири",
+    "category": "Крем-сири та плавлені",
+    "weight": "1 кг",
+    "brand": "Mlekovita",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_148@26-03-2026_15-01-47.jpg",
+    "images": [
+      "photos/photo_148@26-03-2026_15-01-47.jpg"
+    ]
+  },
+  {
+    "id": 740,
+    "title": "Сир твердий",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "+-0,5 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Гауда Міні\nГоландський Ліліпут",
+    "image": "photos/photo_152@26-03-2026_15-04-24.jpg",
+    "images": [
+      "photos/photo_152@26-03-2026_15-04-24.jpg"
+    ]
+  },
+  {
+    "id": 741,
+    "title": "Хамон Subitats",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "100 грам",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_153@26-03-2026_15-18-26.jpg",
+    "images": [
+      "photos/photo_153@26-03-2026_15-18-26.jpg"
+    ]
+  },
+  {
+    "id": 742,
+    "title": "Хіт сезону",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0.15 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Газ уп",
+    "price": "",
+    "comment": "Хамончики курячі\nСиров‘ялені",
+    "image": "photos/photo_154@26-03-2026_15-22-28.jpg",
+    "images": [
+      "photos/photo_154@26-03-2026_15-22-28.jpg"
+    ]
+  },
+  {
+    "id": 743,
+    "title": "Хамончики зі свинини",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0.15",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сиров‘ялені",
+    "image": "photos/photo_155@26-03-2026_15-23-00.jpg",
+    "images": [
+      "photos/photo_155@26-03-2026_15-23-00.jpg"
+    ]
+  },
+  {
+    "id": 746,
+    "title": "Фует",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "150 гр",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Іспанія 🇪🇸",
+    "image": "photos/photo_158@27-03-2026_17-30-16.jpg",
+    "images": [
+      "photos/photo_158@27-03-2026_17-30-16.jpg"
+    ]
+  },
+  {
+    "id": 748,
+    "title": "Філе куряче",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.35 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Копчене",
+    "image": "photos/photo_160@31-03-2026_13-08-12.jpg",
+    "images": [
+      "photos/photo_160@31-03-2026_13-08-12.jpg"
+    ]
+  },
+  {
+    "id": 749,
+    "title": "Грудинка Свинна з перцем",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Варена",
+    "image": "photos/photo_161@31-03-2026_13-08-45.jpg",
+    "images": [
+      "photos/photo_161@31-03-2026_13-08-45.jpg"
+    ]
+  },
+  {
+    "id": 750,
+    "title": "Ковбаса Київська",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.4",
+    "brand": "ТМ собуш",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Напівкопчена",
+    "image": "photos/photo_162@31-03-2026_13-25-49.jpg",
+    "images": [
+      "photos/photo_162@31-03-2026_13-25-49.jpg"
+    ]
+  },
+  {
+    "id": 772,
+    "title": "Ковбаса Золотиста",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.33",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сирокопчена",
+    "image": "photos/photo_163@31-03-2026_13-35-36.jpg",
+    "images": [
+      "photos/photo_163@31-03-2026_13-35-36.jpg"
+    ]
+  },
+  {
+    "id": 771,
+    "title": "Ковбаса Іспанська",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.35",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сирокопчена",
+    "image": "photos/photo_164@31-03-2026_13-36-14.jpg",
+    "images": [
+      "photos/photo_164@31-03-2026_13-36-14.jpg"
+    ]
+  },
+  {
+    "id": 770,
+    "title": "Ковбаса Італійська",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.35",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сирокопчена",
+    "image": "photos/photo_165@31-03-2026_13-36-29.jpg",
+    "images": [
+      "photos/photo_165@31-03-2026_13-36-29.jpg"
+    ]
+  },
+  {
+    "id": 784,
+    "title": "Ковбаса Коньячна",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.35",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сирокопчена",
+    "image": "photos/photo_195@09-04-2026_22-36-42.jpg",
+    "images": [
+      "photos/photo_195@09-04-2026_22-36-42.jpg"
+    ]
+  },
+  {
+    "id": 759,
+    "title": "Ковбаса Президентська",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.5",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Напівкочена",
+    "image": "photos/photo_171@31-03-2026_13-39-23.jpg",
+    "images": [
+      "photos/photo_171@31-03-2026_13-39-23.jpg"
+    ]
+  },
+  {
+    "id": 756,
+    "title": "Ковбаса Банкетна",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.5",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Напівкопчена",
+    "image": "photos/photo_168@31-03-2026_13-37-51.jpg",
+    "images": [
+      "photos/photo_168@31-03-2026_13-37-51.jpg"
+    ]
+  },
+  {
+    "id": 757,
+    "title": "Ковбаса Мармурова",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.,5",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Напівкопчена",
+    "image": "photos/photo_169@31-03-2026_13-38-18.jpg",
+    "images": [
+      "photos/photo_169@31-03-2026_13-38-18.jpg"
+    ]
+  },
+  {
+    "id": 758,
+    "title": "Ковбаса Мʼясна по селянські",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.5",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Напівкочена",
+    "image": "photos/photo_170@31-03-2026_13-38-42.jpg",
+    "images": [
+      "photos/photo_170@31-03-2026_13-38-42.jpg"
+    ]
+  },
+  {
+    "id": 760,
+    "title": "Ковбаса Куряча пресована",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.8",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Варено копчена",
+    "image": "photos/photo_172@31-03-2026_13-39-51.jpg",
+    "images": [
+      "photos/photo_172@31-03-2026_13-39-51.jpg"
+    ]
+  },
+  {
+    "id": 785,
+    "title": "ковбаса Чоризо   Discovery",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.24",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сиров’ялена",
+    "image": "photos/photo_174@07-04-2026_08-00-05.jpg",
+    "images": [
+      "photos/photo_174@07-04-2026_08-00-05.jpg"
+    ]
+  },
+  {
+    "id": 872,
+    "title": "ковбаса Салями Discovery",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0.24 шт",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сиров’ялена",
+    "image": "photos/photo_175@07-04-2026_08-00-36.jpg",
+    "images": [
+      "photos/photo_175@07-04-2026_08-00-36.jpg"
+    ]
+  },
+  {
+    "id": 871,
+    "title": "ковбаса Розетте  Discovery",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.24",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сиров’ялена",
+    "image": "photos/photo_176@07-04-2026_08-00-58.jpg",
+    "images": [
+      "photos/photo_176@07-04-2026_08-00-58.jpg"
+    ]
+  },
+  {
+    "id": 870,
+    "title": "ковбаса Фует   Discovery",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0.24",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сиров’ялена",
+    "image": "photos/photo_177@07-04-2026_08-01-16.jpg",
+    "images": [
+      "photos/photo_177@07-04-2026_08-01-16.jpg"
+    ]
+  },
+  {
+    "id": 767,
+    "title": "ковбаса Махан   Discovery",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0.24",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сиров’ялена",
+    "image": "photos/photo_178@07-04-2026_08-01-37.jpg",
+    "images": [
+      "photos/photo_178@07-04-2026_08-01-37.jpg"
+    ]
+  },
+  {
+    "id": 869,
+    "title": "ковбаса Тартуфо   Discovery",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.24",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сиров’ялена",
+    "image": "photos/photo_179@07-04-2026_08-01-50.jpg",
+    "images": [
+      "photos/photo_179@07-04-2026_08-01-50.jpg"
+    ]
+  },
+  {
+    "id": 868,
+    "title": "ковбаса Суджук   Discovery",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.24",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сиров’ялена",
+    "image": "photos/photo_180@07-04-2026_08-02-05.jpg",
+    "images": [
+      "photos/photo_180@07-04-2026_08-02-05.jpg"
+    ]
+  },
+  {
+    "id": 776,
+    "title": "💯Акційна пропозиція від виробника",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0.18",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Ковбаса салямі Іспанська сирокопчена УМК\nВаууум\nПо всім питанням у приватні повідомлення @alex21web",
+    "image": "photos/photo_187@09-04-2026_22-34-21.jpg",
+    "images": [
+      "photos/photo_187@09-04-2026_22-34-21.jpg"
+    ]
+  },
+  {
+    "id": 777,
+    "title": "Ковбаса Венеція",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.35",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сирокопчена",
+    "image": "photos/photo_188@09-04-2026_22-34-39.jpg",
+    "images": [
+      "photos/photo_188@09-04-2026_22-34-39.jpg"
+    ]
+  },
+  {
+    "id": 837,
+    "title": "Ковбаса Брауншвейська",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.35",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сирокопчена",
+    "image": "photos/photo_189@09-04-2026_22-34-54.jpg",
+    "images": [
+      "photos/photo_189@09-04-2026_22-34-54.jpg"
+    ]
+  },
+  {
+    "id": 834,
+    "title": "Ковбаса сирокопчена \"Українська\" в/г ДСТУ, вакуум по 1 шт, вага 0,4 кг.",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0,4 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_190@09-04-2026_22-35-10.jpg",
+    "images": [
+      "photos/photo_190@09-04-2026_22-35-10.jpg"
+    ]
+  },
+  {
+    "id": 838,
+    "title": "Дуже смачна!!!",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "+-0,250 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Салямі Австрійська\nСирокопчена\nСорт Вищий",
+    "image": "photos/photo_191@09-04-2026_22-35-23.jpg",
+    "images": [
+      "photos/photo_191@09-04-2026_22-35-23.jpg"
+    ]
+  },
+  {
+    "id": 840,
+    "title": "Ковбаска \"Столична\"",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "+-0,350 кг/шт",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сирокопчена\nСорт Вищий",
+    "image": "photos/photo_192@09-04-2026_22-35-40.jpg",
+    "images": [
+      "photos/photo_192@09-04-2026_22-35-40.jpg"
+    ]
+  },
+  {
+    "id": 782,
+    "title": "Новинка !!!",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "+- 0,3 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Ковбаска \"Курхан\"\nСирокопчена\nСорт Вищий\nP.s. у складі філе куряче, а також трохи сальця, що робить цю ковбаску дуже смачною! Рекомендуємо!!!",
+    "image": "photos/photo_193@09-04-2026_22-35-57.jpg",
+    "images": [
+      "photos/photo_193@09-04-2026_22-35-57.jpg"
+    ]
+  },
+  {
+    "id": 873,
+    "title": "ковбаса Севілья  Discovery",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.45",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сиров’ялена",
+    "image": "photos/photo_198@09-04-2026_22-39-09.jpg",
+    "images": [
+      "photos/photo_198@09-04-2026_22-39-09.jpg"
+    ]
+  },
+  {
+    "id": 874,
+    "title": "ковбаса Аліканте Discovery",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.45",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сиров’ялена",
+    "image": "photos/photo_199@09-04-2026_22-39-27.jpg",
+    "images": [
+      "photos/photo_199@09-04-2026_22-39-27.jpg"
+    ]
+  },
+  {
+    "id": 789,
+    "title": "Доступно для замовлення",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "+-0,35 кг/шт.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Ексклюзив!!!\nКовбаска \"Мацик\"\nСиров'ялена, сорт Вищий\nВиготовлена із шиї свинячої\nP.s. продукт в'ялиться за особливою технологією у бараньому пузирі, смак виходить дійсно неперевершений. Мені особисто чимось  нагадало Хамон... Рекомендуємо!!!",
+    "image": "photos/photo_200@09-04-2026_22-39-55.jpg",
+    "images": [
+      "photos/photo_200@09-04-2026_22-39-55.jpg"
+    ]
+  },
+  {
+    "id": 848,
+    "title": "Акція від виробника",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.4 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "\n- 15 % 🔥\nФілей Гранд\nУкраїнський мʼясокомбінат\nСиров’ялена свина вирізка\nВаууум",
+    "image": "photos/photo_256@12-05-2026_13-31-10.jpg",
+    "images": [
+      "photos/photo_256@12-05-2026_13-31-10.jpg"
+    ]
+  },
+  {
+    "id": 822,
+    "title": "Сир Натан",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "4 кг",
+    "brand": "ТМ Polmlek",
+    "country": "Польща",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_208@20-04-2026_19-24-51.jpg",
+    "images": [
+      "photos/photo_208@20-04-2026_19-24-51.jpg"
+    ]
+  },
+  {
+    "id": 1007,
+    "title": "Сир Злотий Мазур Zloty Mazur",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "3.5 кг",
+    "brand": "ТМ Mlekpol",
+    "country": "Польша 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_210@20-04-2026_19-25-14.jpg",
+    "images": [
+      "photos/photo_210@20-04-2026_19-25-14.jpg"
+    ]
+  },
+  {
+    "id": 801,
+    "title": "Сир Брі La polle",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1.6 кг",
+    "brand": "",
+    "country": "Польща",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_211@20-04-2026_19-25-30.jpg",
+    "images": [
+      "photos/photo_211@20-04-2026_19-25-30.jpg"
+    ]
+  },
+  {
+    "id": 826,
+    "title": "Сир Дор блю",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "2.7 кг",
+    "brand": "ТМ Kaserei",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Німеччина 🇩🇪",
+    "image": "photos/photo_213@20-04-2026_19-25-40.jpg",
+    "images": [
+      "photos/photo_213@20-04-2026_19-25-40.jpg"
+    ]
+  },
+  {
+    "id": 972,
+    "title": "Сир Моцарела ТМ Молочна мрія",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "0.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_219@20-04-2026_19-28-03.jpg",
+    "images": [
+      "photos/photo_219@20-04-2026_19-28-03.jpg"
+    ]
+  },
+  {
+    "id": 814,
+    "title": "Сир Голандія  ТМ Комо",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "4 кг",
+    "brand": "",
+    "country": "Україна 🇺🇦",
+    "fat": "Жирність 45 %",
+    "packaging": "",
+    "price": "",
+    "comment": "Брус",
+    "image": "photos/photo_224@23-04-2026_18-54-41.jpg",
+    "images": [
+      "photos/photo_224@23-04-2026_18-54-41.jpg"
+    ]
+  },
+  {
+    "id": 815,
+    "title": "Сир Тралиційний ТМ Комо",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "4 кг",
+    "brand": "",
+    "country": "Україна 🇺🇦",
+    "fat": "Жирність 50 %",
+    "packaging": "",
+    "price": "",
+    "comment": "Брус",
+    "image": "photos/photo_225@23-04-2026_18-54-54.jpg",
+    "images": [
+      "photos/photo_225@23-04-2026_18-54-54.jpg"
+    ]
+  },
+  {
+    "id": 816,
+    "title": "Сир Сметанковий  ТМ Комо",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "4 кг",
+    "brand": "",
+    "country": "Україна 🇺🇦",
+    "fat": "Жирність 50 %",
+    "packaging": "",
+    "price": "",
+    "comment": "Брус",
+    "image": "photos/photo_226@23-04-2026_18-55-06.jpg",
+    "images": [
+      "photos/photo_226@23-04-2026_18-55-06.jpg"
+    ]
+  },
+  {
+    "id": 817,
+    "title": "Сир Кантрі  ТМ Комо",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "4 кг",
+    "brand": "",
+    "country": "Україна 🇺🇦",
+    "fat": "Жирність 50 %",
+    "packaging": "",
+    "price": "",
+    "comment": "Брус",
+    "image": "photos/photo_227@23-04-2026_18-55-20.jpg",
+    "images": [
+      "photos/photo_227@23-04-2026_18-55-20.jpg"
+    ]
+  },
+  {
+    "id": 818,
+    "title": "Сир Горіховий ТМ Комо",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "4 кг",
+    "brand": "",
+    "country": "Україна 🇺🇦",
+    "fat": "Жирність 50 %",
+    "packaging": "",
+    "price": "",
+    "comment": "Брус",
+    "image": "photos/photo_228@23-04-2026_18-55-31.jpg",
+    "images": [
+      "photos/photo_228@23-04-2026_18-55-31.jpg"
+    ]
+  },
+  {
+    "id": 819,
+    "title": "CИР АНГЛІЙСЬКИЙ ВЕНСЛIДЕЙЛ З ШОКОЛАДОМ ТА АПЕЛЬСИНОМ",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "Жирність 42%",
+    "packaging": "",
+    "price": "",
+    "comment": "TM ILCHESTER",
+    "image": "photos/photo_229@28-04-2026_11-01-51.jpg",
+    "images": [
+      "photos/photo_229@28-04-2026_11-01-51.jpg"
+    ]
+  },
+  {
+    "id": 820,
+    "title": "Горгонзола Дольче",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "1.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Igor Casa Leonardi",
+    "image": "photos/photo_230@28-04-2026_11-02-05.jpg",
+    "images": [
+      "photos/photo_230@28-04-2026_11-02-05.jpg"
+    ]
+  },
+  {
+    "id": 992,
+    "title": "Сир Швейцарський",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "5.5 кг",
+    "brand": "ТМ Wloszczowski",
+    "country": "Польща 🇵🇱",
+    "fat": "Жирність 45%",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_240@30-04-2026_11-02-51.jpg",
+    "images": [
+      "photos/photo_240@30-04-2026_11-02-51.jpg"
+    ]
+  },
+  {
+    "id": 833,
+    "title": "Сир Старий Олендер",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "2.2 кг",
+    "brand": "ТМ Spomlek",
+    "country": "Польща 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сегмент",
+    "image": "photos/photo_242@30-04-2026_11-05-33.jpg",
+    "images": [
+      "photos/photo_242@30-04-2026_11-05-33.jpg"
+    ]
+  },
+  {
+    "id": 841,
+    "title": "Філадельфія з зеленню",
+    "section": "Сири",
+    "category": "Крем-сири та плавлені",
+    "weight": "175 гр",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_249@30-04-2026_19-42-35.jpg",
+    "images": [
+      "photos/photo_249@30-04-2026_19-42-35.jpg"
+    ]
+  },
+  {
+    "id": 842,
+    "title": "Сир Philadelphia паприка",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "175гр.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "\nНімеччина",
+    "image": "photos/photo_250@04-05-2026_16-22-11.jpg",
+    "images": [
+      "photos/photo_250@04-05-2026_16-22-11.jpg"
+    ]
+  },
+  {
+    "id": 843,
+    "title": "Сир Philadelphia безлактозний",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "150 грам .",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "\nНімеччина",
+    "image": "photos/photo_251@04-05-2026_16-23-01.jpg",
+    "images": [
+      "photos/photo_251@04-05-2026_16-23-01.jpg"
+    ]
+  },
+  {
+    "id": 867,
+    "title": "Новинка 🔥🔥🔥",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Ковбаса Індазія\nТвердого копчення",
+    "image": "photos/photo_275@15-05-2026_10-02-00.jpg",
+    "images": [
+      "photos/photo_275@15-05-2026_10-02-00.jpg"
+    ]
+  },
+  {
+    "id": 847,
+    "title": "Рулет грудка індчиий",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.8 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_255@08-05-2026_08-52-28.jpg",
+    "images": [
+      "photos/photo_255@08-05-2026_08-52-28.jpg"
+    ]
+  },
+  {
+    "id": 850,
+    "title": "Очікуємо на пʼятницю новинку",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.7 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "\nКовбаски для гриля\nЄгерські з сиром\nГаз",
+    "image": "photos/photo_258@12-05-2026_13-58-34.jpg",
+    "images": [
+      "photos/photo_258@12-05-2026_13-58-34.jpg"
+    ]
+  },
+  {
+    "id": 851,
+    "title": "Ексклюзив!",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "1680 грам",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Набір ковбас\nСиров'ялені\nПреміум якості\n7 видів",
+    "image": "photos/photo_259@14-05-2026_11-23-11.jpg",
+    "images": [
+      "photos/photo_259@14-05-2026_11-23-11.jpg"
+    ]
+  },
+  {
+    "id": 875,
+    "title": "Сиров'ялені ковбаси преміум якості!!!",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "+-0,5 кг/шт",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "У складі 98% м'яса і 2% спецій!!!\nБажаєш справжньої ковбаси?\nТоді тобі до нас!!!\nІталійська з прованськими травами\nАліканте\nЧичерон\nСалямі Севілья",
+    "image": "photos/photo_283@19-05-2026_12-32-53.jpg",
+    "images": [
+      "photos/photo_283@19-05-2026_12-32-53.jpg"
+    ]
+  },
+  {
+    "id": 877,
+    "title": "ТМ Discovery. Палермо с/в, в/г, т/у діаметр 80 мм, вага 0,4 кг",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0,4 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_285@19-05-2026_12-33-53.jpg",
+    "images": [
+      "photos/photo_285@19-05-2026_12-33-53.jpg"
+    ]
+  },
+  {
+    "id": 878,
+    "title": "Новинка. ТМ Discovery. Салями мілано с/в, в/г, т/у діаметр 80 мм, вага 0,5 кг",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0,5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_286@19-05-2026_12-34-21.jpg",
+    "images": [
+      "photos/photo_286@19-05-2026_12-34-21.jpg"
+    ]
+  },
+  {
+    "id": 879,
+    "title": "Моцарелла в розсолі Максі",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "1.7 кг",
+    "brand": "ТМ Молочна Мрія",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_287@19-05-2026_13-09-22.jpg",
+    "images": [
+      "photos/photo_287@19-05-2026_13-09-22.jpg"
+    ]
+  },
+  {
+    "id": 880,
+    "title": "Крем сир До суші",
+    "section": "Сири",
+    "category": "Крем-сири та плавлені",
+    "weight": "1 кг",
+    "brand": "ТМ Piatnica",
+    "country": "Польща 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_288@21-05-2026_11-13-38.jpg",
+    "images": [
+      "photos/photo_288@21-05-2026_11-13-38.jpg"
+    ]
+  },
+  {
+    "id": 881,
+    "title": "Крем сир зі смаком лососю",
+    "section": "Сири",
+    "category": "Крем-сири та плавлені",
+    "weight": "0.15 кг",
+    "brand": "ТМ Piatnica",
+    "country": "Польща 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_289@21-05-2026_11-16-15.jpg",
+    "images": [
+      "photos/photo_289@21-05-2026_11-16-15.jpg"
+    ]
+  },
+  {
+    "id": 882,
+    "title": "Сир нарізка Ramzes",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "0.135 кг",
+    "brand": "ТМ Ryki",
+    "country": "Польща 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_290@21-05-2026_11-18-41.jpg",
+    "images": [
+      "photos/photo_290@21-05-2026_11-18-41.jpg"
+    ]
+  },
+  {
+    "id": 967,
+    "title": "Сир Grand Formaggio (пластівці)",
+    "section": "Сири",
+    "category": "Тверді витримані",
+    "weight": "0.1 кг",
+    "brand": "ТМ Rokiskio",
+    "country": "Литва 🇱🇹",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_291@21-05-2026_11-22-20.jpg",
+    "images": [
+      "photos/photo_291@21-05-2026_11-22-20.jpg"
+    ]
+  },
+  {
+    "id": 884,
+    "title": "Сир Grand Formaggio (тертий )",
+    "section": "Сири",
+    "category": "Тверді витримані",
+    "weight": "0.1 кг",
+    "brand": "ТМ Rokiskio",
+    "country": "Литва 🇱🇹",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_292@21-05-2026_11-24-03.jpg",
+    "images": [
+      "photos/photo_292@21-05-2026_11-24-03.jpg"
+    ]
+  },
+  {
+    "id": 885,
+    "title": "Сир нарізка Ementaler",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "0.135 кг",
+    "brand": "ТМ Ryki",
+    "country": "Польща 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_293@21-05-2026_11-27-26.jpg",
+    "images": [
+      "photos/photo_293@21-05-2026_11-27-26.jpg"
+    ]
+  },
+  {
+    "id": 886,
+    "title": "Сир нарізка Koneser",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "0.135 кг",
+    "brand": "ТМ Ryki",
+    "country": "Польща 🇵🇱",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_294@21-05-2026_11-29-47.jpg",
+    "images": [
+      "photos/photo_294@21-05-2026_11-29-47.jpg"
+    ]
+  },
+  {
+    "id": 887,
+    "title": "Йогурт Грецький",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "0.28 кг",
+    "brand": "ТМ Точно молочно",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Дуже смачний 🔥🔥🔥",
+    "image": "photos/photo_295@21-05-2026_12-53-18.jpg",
+    "images": [
+      "photos/photo_295@21-05-2026_12-53-18.jpg"
+    ]
+  },
+  {
+    "id": 899,
+    "title": "Десерт сирковий Polmlek Capresi збитий зі смаком лимону  150г",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "150г",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Всі інші смаки теж є винаяності і доступні до замовлення",
+    "image": "photos/photo_296@21-05-2026_18-23-36.jpg",
+    "images": [
+      "photos/photo_296@21-05-2026_18-23-36.jpg"
+    ]
+  },
+  {
+    "id": 889,
+    "title": "⚪ Сир Класик 50% 2,6кг (Кошик смаку)",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "2,6кг",
+    "brand": "",
+    "country": "",
+    "fat": "50%",
+    "packaging": "",
+    "price": "",
+    "comment": "Сир Класик 50% — напівтвердий сир із ніжним вершковим смаком та щільною текстурою. Ідеально підходить для бутербродів, сніданків, сирних нарізок, запікання та приготування улюблених страв. Добре плавиться та має приємний насичений смак, який сподобається і дорослим, і дітям.",
+    "image": "photos/photo_297@22-05-2026_18-10-02.jpg",
+    "images": [
+      "photos/photo_297@22-05-2026_18-10-02.jpg"
+    ]
+  },
+  {
+    "id": 890,
+    "title": "🔴 Ковбаса Золотиста салямі 1 г (Ові-кол)",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0.25 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Сирокопчена\nЗолотиста салямі від Ові-кол — справжня перлина серед копчених ковбас. Її ніжна текстура та насичений смак роблять її ідеальним доповненням до сирної тарілки або на бутерброд. Спробуйте з келихом червоного вина для повного гастрономічного задоволення",
+    "image": "photos/photo_298@23-05-2026_16-14-05.jpg",
+    "images": [
+      "photos/photo_298@23-05-2026_16-14-05.jpg"
+    ]
+  },
+  {
+    "id": 898,
+    "title": "Новинка ✅",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Вуха свинні з хроном\nФіксована вага 100 грам",
+    "image": "photos/photo_299@26-05-2026_14-34-24.jpg",
+    "images": [
+      "photos/photo_299@26-05-2026_14-34-24.jpg"
+    ]
+  },
+  {
+    "id": 894,
+    "title": "На субботу очікуємо новинку",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.7",
+    "brand": "ТМ Крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "\nЧверть курячагорячого копченя\nДуже смачна та соковита",
+    "image": "photos/photo_302@28-05-2026_13-43-07.jpg",
+    "images": [
+      "photos/photo_302@28-05-2026_13-43-07.jpg"
+    ]
+  },
+  {
+    "id": 895,
+    "title": "Сир Mascarpone 40% 250г (OSM Bierun)",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "250г",
+    "brand": "",
+    "country": "",
+    "fat": "40%",
+    "packaging": "",
+    "price": "",
+    "comment": "Шовковистий крем-сир Mascarpone з вмістом жиру 40% від OSM Bierun. Ідеальний для десертів, як-от тірамісу, або для кремових соусів чи пасти. Легко намазується на хрусткий багет чи додається до свіжих ягід.",
+    "image": "photos/photo_303@02-06-2026_12-33-00.jpg",
+    "images": [
+      "photos/photo_303@02-06-2026_12-33-00.jpg"
+    ]
+  },
+  {
+    "id": 1024,
+    "title": "Сир козячий молодий Mild Chevrette Frico",
+    "section": "Сири",
+    "category": "Козячі сири",
+    "weight": "4.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "Жирність 50%",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_304@08-06-2026_17-30-06.jpg",
+    "images": [
+      "photos/photo_304@08-06-2026_17-30-06.jpg"
+    ]
+  },
+  {
+    "id": 1020,
+    "title": "Сир Salami Serenada з томатами та базиліком 45% 1,6кг (Spomlek)",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1,6кг",
+    "brand": "",
+    "country": "",
+    "fat": "45%",
+    "packaging": "",
+    "price": "",
+    "comment": "Сир Salami Serenada від Spomlek — це справжня симфонія смаків. Поєднання соковитих томатів та ароматного базиліку створює унікальний смаковий акцент. Ідеальний для бутербродів, салатів або як самостійна закуска.",
+    "image": "photos/photo_311@11-06-2026_17-14-59.jpg",
+    "images": [
+      "photos/photo_311@11-06-2026_17-14-59.jpg"
+    ]
+  },
+  {
+    "id": 905,
+    "title": "🔴 Ковбаса Сніжна салямі в.г. сирокопчена (Ові-кол)",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сніжна салямі від Ові-кол — це вишукане поєднання смаку та аромату. Сирокопчена до досконалості, вона стане ідеальним доповненням до вашої сирної тарілки або апетитною закускою до келиха червоного вина. Тонкі скибочки розкриють усю глибину смаку",
+    "image": "photos/photo_312@17-06-2026_15-00-31.jpg",
+    "images": [
+      "photos/photo_312@17-06-2026_15-00-31.jpg"
+    ]
+  },
+  {
+    "id": 1000,
+    "title": "Сир Goya 40% (Rokiskio)",
+    "section": "Сири",
+    "category": "Тверді витримані",
+    "weight": "5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "40%",
+    "packaging": "",
+    "price": "",
+    "comment": "Сир Goya 40% від Rokiskio — це витриманий делікатес для справжніх гурманів. Його насичена текстура та багатий смак ідеально доповнять пасту, піцу або сирну тарілку. Спробуйте з келихом червоного вина для повного задоволення.",
+    "image": "photos/photo_313@18-06-2026_14-36-02.jpg",
+    "images": [
+      "photos/photo_313@18-06-2026_14-36-02.jpg"
+    ]
+  },
+  {
+    "id": 907,
+    "title": "⚪ Сир Radamer 45% (Spomlek)",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "45%",
+    "packaging": "",
+    "price": "",
+    "comment": "Radamer 45% від Spomlek — це сир, що підкорює своїм насиченим смаком та вишуканою текстурою. Ідеально підходить для сирної тарілки, додає глибини пасті або стає чудовим супутником білого вина. Відкрийте для себе цей делікатес у новому світлі!",
+    "image": "photos/photo_314@18-06-2026_14-37-09.jpg",
+    "images": [
+      "photos/photo_314@18-06-2026_14-37-09.jpg"
+    ]
+  },
+  {
+    "id": 908,
+    "title": "Сир Niva Moravia з пліснявою 60% 3кг (Madeta)",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "3кг",
+    "brand": "",
+    "country": "",
+    "fat": "60%",
+    "packaging": "",
+    "price": "",
+    "comment": "Сир Niva Moravia від Madeta — це справжня симфонія смаку. З ніжною текстурою та благородною пліснявою, він стане зіркою вашої сирної тарілки. Ідеальний до келиха білого вина або на хрусткому багеті.",
+    "image": "photos/photo_315@18-06-2026_14-37-53.jpg",
+    "images": [
+      "photos/photo_315@18-06-2026_14-37-53.jpg"
+    ]
+  },
+  {
+    "id": 909,
+    "title": "Сир Gorgonzola Piccante 57% (Igor)",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "57%",
+    "packaging": "",
+    "price": "",
+    "comment": "Пікантний сир Gorgonzola Piccante від Igor — справжня зірка серед сирів з пліснявою. Його насичена текстура та виразний смак блакитної плісняви створюють неповторний гастрономічний досвід. Спробуйте на хрусткому хлібі з медом, у пасті або на сирній тарілці.",
+    "image": "photos/photo_316@22-06-2026_19-20-36.jpg",
+    "images": [
+      "photos/photo_316@22-06-2026_19-20-36.jpg"
+    ]
+  },
+  {
+    "id": 910,
+    "title": "Сир Soft Cheese 21% 500г (California)",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "500г",
+    "brand": "",
+    "country": "",
+    "fat": "21%",
+    "packaging": "",
+    "price": "",
+    "comment": "Кремовий і ніжний, цей сир від California стане вашим улюбленцем для сніданків. Ідеально намащуйте на свіжий хліб або крекери. З вмістом жиру 21% — це справжня насолода для гурманів, які цінують легкість і смак.",
+    "image": "photos/photo_317@22-06-2026_19-21-13.jpg",
+    "images": [
+      "photos/photo_317@22-06-2026_19-21-13.jpg"
+    ]
+  },
+  {
+    "id": 911,
+    "title": "Ковбаса Курхан",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.35",
+    "brand": "ТМ УМК",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "\nСирокопчена",
+    "image": "photos/photo_318@25-06-2026_13-15-46.jpg",
+    "images": [
+      "photos/photo_318@25-06-2026_13-15-46.jpg"
+    ]
+  },
+  {
+    "id": 914,
+    "title": "🔴 Ковбаса Мортаделла варена в.г. (УМК)",
+    "section": "М'ясна продукція",
+    "category": "Варені та варено-копчені",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Італійська класика на вашому столі. Варена ковбаса Мортаделла від УМК з ніжною текстурою та вкрапленнями кусочків ароматного сала - ідеальна для бутербродів, чи просто з хрустким багетом.",
+    "image": "photos/photo_321@06-07-2026_18-53-23.jpg",
+    "images": [
+      "photos/photo_321@06-07-2026_18-53-23.jpg"
+    ]
+  },
+  {
+    "id": 941,
+    "title": "В наявності найсвіжіша,тільки приготовлена",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "1 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Бринза Овеча ТМ Крафт\nНатуральна малосолона",
+    "image": "photos/photo_322@09-07-2026_19-17-28.jpg",
+    "images": [
+      "photos/photo_322@09-07-2026_19-17-28.jpg"
+    ]
+  },
+  {
+    "id": 916,
+    "title": "Сирні палички з моцарелли для запікання з томатним соусом 45% 300г (Coburger)",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "300г",
+    "brand": "",
+    "country": "",
+    "fat": "45%",
+    "packaging": "",
+    "price": "",
+    "comment": "Хрусткі зовні, тягучі всередині. Сирні палички з моцарелли для запікання від Coburger — ідеальна закуска для вечірки чи кіносеансу. Просто занурте в томатний соус і насолоджуйтесь кожним шматочком.",
+    "image": "photos/photo_323@16-07-2026_17-37-20.jpg",
+    "images": [
+      "photos/photo_323@16-07-2026_17-37-20.jpg"
+    ]
+  },
+  {
+    "id": 917,
+    "title": "ТМ Discovery. Салями мілано",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0,5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "с/в, в/г, т/у\nдіаметр 80 мм,",
+    "image": "photos/photo_324@19-07-2026_16-48-59.jpg",
+    "images": [
+      "photos/photo_324@19-07-2026_16-48-59.jpg"
+    ]
+  },
+  {
+    "id": 918,
+    "title": "ТМ Discovery Палермо",
+    "section": "М'ясна продукція",
+    "category": "Сирокопчені та сиров'ялені",
+    "weight": "0,5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "с/в, в/г, т/у\nдіаметр 80 мм,",
+    "image": "photos/photo_325@19-07-2026_16-49-15.jpg",
+    "images": [
+      "photos/photo_325@19-07-2026_16-49-15.jpg"
+    ]
+  },
+  {
+    "id": 921,
+    "title": "Вага 0.5",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_328@22-07-2026_15-17-26.jpg",
+    "images": [
+      "photos/photo_328@22-07-2026_15-17-26.jpg"
+    ]
+  },
+  {
+    "id": 922,
+    "title": "Вага 2.5 кг",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "2.5 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Ідеально підходить для піци 🍕",
+    "image": "photos/photo_329@22-07-2026_15-20-35.jpg",
+    "images": [
+      "photos/photo_329@22-07-2026_15-20-35.jpg"
+    ]
+  },
+  {
+    "id": 923,
+    "title": "🔴 Ковбаски варені в маринаді гострі з медом (УМК)",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Пікантність і солодкість в одному дуеті! Варені ковбаски від УМК з гострим маринадом та медовими нотами. Спробуйте їх на грилі або в гарячих сендвічах — для тих, хто любить гострі відчуття.",
+    "image": "photos/photo_330@31-07-2026_20-44-09.jpg",
+    "images": [
+      "photos/photo_330@31-07-2026_20-44-09.jpg"
+    ]
+  },
+  {
+    "id": 924,
+    "title": "Акция до 18.08🔥",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "",
+    "brand": "ТМ молочна мрія",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "всього 200 грн за кг",
+    "comment": "Моцарелла в шариках міні",
+    "image": "photos/photo_331@14-08-2026_19-42-08.jpg",
+    "images": [
+      "photos/photo_331@14-08-2026_19-42-08.jpg"
+    ]
+  },
+  {
+    "id": 927,
+    "title": "⚪ Намазка із сала з часником та зеленню 450г (Крафт)",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "450г",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Крафтова намазка із сала з часником та зеленню — справжня українська класика. Ідеальна на свіжому хлібі чи з гарячими картопляними дерунами. Відчуйте гармонію смаків, де ніжне сало поєднується з пікантністю часнику та свіжістю зелені.",
+    "image": "photos/photo_332@10-09-2026_11-34-09.jpg",
+    "images": [
+      "photos/photo_332@10-09-2026_11-34-09.jpg"
+    ]
+  },
+  {
+    "id": 928,
+    "title": "Сир Старий Олендер 12 місяців 45% 180г (Spomlek)",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "180г",
+    "brand": "",
+    "country": "",
+    "fat": "45%",
+    "packaging": "",
+    "price": "",
+    "comment": "Витриманий 12 місяців, цей сир Старий Олендер від Spomlek має насичений смак і кремову текстуру. Ідеальний для сирної тарілки, до келиха червоного вина або просто з хрустким багетом. Відчуйте глибину його аромату з кожним шматочком.",
+    "image": "photos/photo_333@17-09-2026_13-06-02.jpg",
+    "images": [
+      "photos/photo_333@17-09-2026_13-06-02.jpg"
+    ]
+  },
+  {
+    "id": 944,
+    "title": "Сир Гауда 45% (Serenada)",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "45%",
+    "packaging": "",
+    "price": "",
+    "comment": "Сир Гауда 45% від Serenada — це класика з ніжною текстурою та вершковим смаком. Ідеальний для бутербродів, запіканок або просто з вином. Наріжте тонкими скибочками і насолоджуйтесь кожним шматочком.",
+    "image": "photos/photo_334@17-09-2026_13-06-53.jpg",
+    "images": [
+      "photos/photo_334@17-09-2026_13-06-53.jpg"
+    ]
+  },
+  {
+    "id": 930,
+    "title": "Сир для суші вершковий 1кг (Wloszczowa)",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "М'який вершковий сир для суші від Wloszczowa. Ідеально підходить для ролів, надаючи їм ніжності та кремової текстури. Спробуйте також у салатах або на хрусткому хлібі для неперевершеного смаку.",
+    "image": "photos/photo_335@17-09-2026_13-08-01.jpg",
+    "images": [
+      "photos/photo_335@17-09-2026_13-08-01.jpg"
+    ]
+  },
+  {
+    "id": 932,
+    "title": "🍗 Крила курячі «Crispy»",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Хрусткі курячі крильця в апетитній паніровці — чудовий варіант для швидкого та смачного перекусу. Зовні — золотиста хрумка скоринка, всередині — ніжне куряче м’ясо.\nІдеально для:\n• швидкого обіду або вечері\n• приготування у фритюрі, духовці чи аерогрилі\n• закуски до столу\n• домашнього фастфуду\nФасування: 2 кг\n❄️ Стан: заморожений продукт\n🍗 Вид: крило (ліктьова частина) куряче, у паніровці\nХрумкі, соковиті та дуже зручні у приготуванні! 😋",
+    "image": "photos/photo_336@01-10-2026_15-16-04.jpg",
+    "images": [
+      "photos/photo_336@01-10-2026_15-16-04.jpg"
+    ]
+  },
+  {
+    "id": 934,
+    "title": "Нагетси «Легко»із Філе курчат",
+    "section": "Інше",
+    "category": "Інші товари",
+    "weight": "3 кг/упак.",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "P.s. дуже смачно, однозначно рекомендуємо!!!\nПродукт вже готовий до споживання після розморожування. Можна нагріти в мікрохвильовці, але для більш яскравого смаку рекомендуємо обсмажити трохи на пательні на вершковому маслі!!!",
+    "image": "photos/photo_338@01-10-2026_15-21-13.jpg",
+    "images": [
+      "photos/photo_338@01-10-2026_15-21-13.jpg"
+    ]
+  },
+  {
+    "id": 936,
+    "title": "Ковбаса Старокиївська",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.5",
+    "brand": "ТМ УМК",
+    "country": "",
+    "fat": "",
+    "packaging": "Вакуум",
+    "price": "",
+    "comment": "Варено копчена",
+    "image": "photos/photo_339@15-10-2026_13-46-23.jpg",
+    "images": [
+      "photos/photo_339@15-10-2026_13-46-23.jpg"
+    ]
+  },
+  {
+    "id": 937,
+    "title": "🧀 Rokiškio Grand Formaggio",
+    "section": "Сири",
+    "category": "Тверді витримані",
+    "weight": "1 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "🧀 Rokiškio Grand Formaggio — сир для справжніх гурманів!\nВишуканий смак, насичений сирний аромат і ніжна текстура — чудовий вибір для тих, хто цінує якісні сири.\nБез лактози\nЗручний формат для домашнього використання та професійної кухні\nІдеально підходить для пасти, піци, салатів, запіканок і гарячих страв\nЧудово смакує у поєднанні з хлібом, овочами та улюбленими закусками\nСмачний вибір для щоденних страв і кулінарних шедеврів! 😋",
+    "image": "photos/photo_340@15-10-2026_14-12-18.jpg",
+    "images": [
+      "photos/photo_340@15-10-2026_14-12-18.jpg"
+    ]
+  },
+  {
+    "id": 938,
+    "title": "Новинка 🟡 Сир Burratina м'який з вершками 40% 125г (Sabelli)",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "125г",
+    "brand": "",
+    "country": "",
+    "fat": "40%",
+    "packaging": "",
+    "price": "",
+    "comment": "Сир Burratina від Sabelli — це ніжність в кожній кульці. М'яка текстура з вершками всередині, що тане в роті. Ідеально підходить для салатів з помідорами та базиліком, або просто з хрустким хлібом.",
+    "image": "photos/photo_341@19-10-2026_17-26-25.jpg",
+    "images": [
+      "photos/photo_341@19-10-2026_17-26-25.jpg"
+    ]
+  },
+  {
+    "id": 954,
+    "title": "maasdam friesland campina",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "12 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Сир  в наявності",
+    "image": "photos/photo_347@05-11-2026_12-30-50.jpg",
+    "images": [
+      "photos/photo_347@05-11-2026_12-30-50.jpg"
+    ]
+  },
+  {
+    "id": 1005,
+    "title": "Сир Mini Gauda",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1 кг",
+    "brand": "ТМ Mlekpol",
+    "country": "Польща 🇵🇱",
+    "fat": "Жирність 45%",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_349@05-11-2026_12-32-11.jpg",
+    "images": [
+      "photos/photo_349@05-11-2026_12-32-11.jpg"
+    ]
+  },
+  {
+    "id": 1009,
+    "title": "Сир Чеддер тостовий",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "1.033 кг",
+    "brand": "ТМ Mlekovita",
+    "country": "Польща",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_380@12-11-2026_16-22-38.jpg",
+    "images": [
+      "photos/photo_380@12-11-2026_16-22-38.jpg"
+    ]
+  },
+  {
+    "id": 1018,
+    "title": "Бринза болгарська",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "4.5 кг",
+    "brand": "ТМ світ сир",
+    "country": "Україна 🇺🇦",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_385@12-11-2026_16-28-23.jpg",
+    "images": [
+      "photos/photo_385@12-11-2026_16-28-23.jpg"
+    ]
+  },
+  {
+    "id": 980,
+    "title": "Моцарелла Терта",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "1 кг",
+    "brand": "Поліська сироварня",
+    "country": "",
+    "fat": "",
+    "packaging": "Газ уп",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_360@09-11-2026_20-33-15.jpg",
+    "images": [
+      "photos/photo_360@09-11-2026_20-33-15.jpg"
+    ]
+  },
+  {
+    "id": 1028,
+    "title": "Рулька Свинна копчена",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "1 кг",
+    "brand": "ТМ Крафт",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_361@11-11-2026_14-48-13.jpg",
+    "images": [
+      "photos/photo_361@11-11-2026_14-48-13.jpg"
+    ]
+  },
+  {
+    "id": 982,
+    "title": "Помідори мариновані по домашньому",
+    "section": "Соління та закуски",
+    "category": "Соління та салати",
+    "weight": "3 кг",
+    "brand": "ТМ Тріумф",
+    "country": "",
+    "fat": "",
+    "packaging": "Пл відро",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_362@12-11-2026_12-37-38.jpg",
+    "images": [
+      "photos/photo_362@12-11-2026_12-37-38.jpg"
+    ]
+  },
+  {
+    "id": 983,
+    "title": "Капуста квашена",
+    "section": "Соління та закуски",
+    "category": "Соління та салати",
+    "weight": "5 кг",
+    "brand": "ТМ Тріумф",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_363@12-11-2026_12-38-27.jpg",
+    "images": [
+      "photos/photo_363@12-11-2026_12-38-27.jpg"
+    ]
+  },
+  {
+    "id": 984,
+    "title": "Помідори квашені по домашньому",
+    "section": "Соління та закуски",
+    "category": "Соління та салати",
+    "weight": "3 кг",
+    "brand": "ТМ Тріумф",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_362@12-11-2026_12-37-38.jpg",
+    "images": [
+      "photos/photo_362@12-11-2026_12-37-38.jpg"
+    ]
+  },
+  {
+    "id": 985,
+    "title": "Цвітна капуста по корейські",
+    "section": "Соління та закуски",
+    "category": "Соління та салати",
+    "weight": "3 кг",
+    "brand": "ТМ Тріумф",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_365@12-11-2026_12-40-01.jpg",
+    "images": [
+      "photos/photo_365@12-11-2026_12-40-01.jpg"
+    ]
+  },
+  {
+    "id": 986,
+    "title": "Кім і з пекінської капусти",
+    "section": "Соління та закуски",
+    "category": "Соління та салати",
+    "weight": "3 кг",
+    "brand": "ТМ Тріумф",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_366@12-11-2026_12-40-41.jpg",
+    "images": [
+      "photos/photo_366@12-11-2026_12-40-41.jpg"
+    ]
+  },
+  {
+    "id": 987,
+    "title": "Перець гострий 🌶️",
+    "section": "Соління та закуски",
+    "category": "Соління та салати",
+    "weight": "2 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_367@12-11-2026_12-41-12.jpg",
+    "images": [
+      "photos/photo_367@12-11-2026_12-41-12.jpg"
+    ]
+  },
+  {
+    "id": 988,
+    "title": "Перець болгарський в медово-часниковому маринаді",
+    "section": "Соління та закуски",
+    "category": "Соління та салати",
+    "weight": "3 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_368@12-11-2026_12-42-08.jpg",
+    "images": [
+      "photos/photo_368@12-11-2026_12-42-08.jpg"
+    ]
+  },
+  {
+    "id": 989,
+    "title": "Квасоля по корейські",
+    "section": "Соління та закуски",
+    "category": "Соління та салати",
+    "weight": "2 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_369@12-11-2026_12-44-49.jpg",
+    "images": [
+      "photos/photo_369@12-11-2026_12-44-49.jpg"
+    ]
+  },
+  {
+    "id": 990,
+    "title": "Печериці мариновані",
+    "section": "Соління та закуски",
+    "category": "Соління та салати",
+    "weight": "3 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_370@12-11-2026_12-45-36.jpg",
+    "images": [
+      "photos/photo_370@12-11-2026_12-45-36.jpg"
+    ]
+  },
+  {
+    "id": 994,
+    "title": "Сир Радамер",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "5 кг",
+    "brand": "ТМ Spomlek",
+    "country": "Польща 🇵🇱",
+    "fat": "Жирність 45%",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_372@12-11-2026_16-17-23.jpg",
+    "images": [
+      "photos/photo_372@12-11-2026_16-17-23.jpg"
+    ]
+  },
+  {
+    "id": 996,
+    "title": "Сир Cezar Ryki",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Брус вага 2.8 кг\nНіжний сир по-голландськи з визначними смаковими якостями, що розвиваються протягом 10 тижнів дозрівання на ялинових дошках. Тому збагачений легкою пряністю, якої немає у класичних сирів.",
+    "image": "photos/photo_373@12-11-2026_16-17-57.jpg",
+    "images": [
+      "photos/photo_373@12-11-2026_16-17-57.jpg"
+    ]
+  },
+  {
+    "id": 1001,
+    "title": "Сир \"Монастирський\" твердий витриманий 50%",
+    "section": "Сири",
+    "category": "Тверді витримані",
+    "weight": "2 кг",
+    "brand": "Клуб Сиру",
+    "country": "",
+    "fat": "50%",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_376@12-11-2026_16-20-59.jpg",
+    "images": [
+      "photos/photo_376@12-11-2026_16-20-59.jpg"
+    ]
+  },
+  {
+    "id": 1003,
+    "title": "Сир Добродар",
+    "section": "Сири",
+    "category": "Напівтверді та класичні",
+    "weight": "4 кг",
+    "brand": "ТМ Звени Гора",
+    "country": "Україна 🇺🇦",
+    "fat": "Жирність 50 %",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_377@12-11-2026_16-21-23.jpg",
+    "images": [
+      "photos/photo_377@12-11-2026_16-21-23.jpg"
+    ]
+  },
+  {
+    "id": 1017,
+    "title": "Сир Моцарела кульки у розсолі  ТМ Молочна мрія",
+    "section": "Сири",
+    "category": "Розсільні та м'які",
+    "weight": "1.7 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "Пластикове відро",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_384@12-11-2026_16-25-10.jpg",
+    "images": [
+      "photos/photo_384@12-11-2026_16-25-10.jpg"
+    ]
+  },
+  {
+    "id": 1022,
+    "title": "Сир козячий молодий \"Goat Mild",
+    "section": "Сири",
+    "category": "Козячі сири",
+    "weight": "4 кг",
+    "brand": "ТМ Landana",
+    "country": "Нідерланди 🇳🇱",
+    "fat": "Жирність 50 %",
+    "packaging": "",
+    "price": "",
+    "comment": "",
+    "image": "photos/photo_387@19-11-2026_16-29-56.jpg",
+    "images": [
+      "photos/photo_387@19-11-2026_16-29-56.jpg"
+    ]
+  },
+  {
+    "id": 1026,
+    "title": "Ковбаса «Селянська» копчена 🌟",
+    "section": "М'ясна продукція",
+    "category": "Делікатеси та рулети",
+    "weight": "0.7 кг",
+    "brand": "",
+    "country": "",
+    "fat": "",
+    "packaging": "",
+    "price": "",
+    "comment": "Справжній смак домашніх м’ясних традицій! 😋\nАпетитна, ароматна ковбаска з насиченим м’ясним смаком, ніжною текстурою та золотистою скоринкою. Копчення та запікання надають їй особливого аромату й неповторного смаку.",
+    "image": "photos/photo_389@27-11-2026_17-16-03.jpg",
+    "images": [
+      "photos/photo_389@27-11-2026_17-16-03.jpg"
+    ]
+  }
+]
